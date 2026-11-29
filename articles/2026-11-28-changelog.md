@@ -8,7 +8,7 @@ summary: A day on tables. Talking to a table writes notes, and a ramble comes
   are voice notes kept as chats, changing a post's type, and reading the words
   in 54,000 saved pictures.
 category: changelog
-draft: true
+draft: false
 ---
 
 ## Voice
