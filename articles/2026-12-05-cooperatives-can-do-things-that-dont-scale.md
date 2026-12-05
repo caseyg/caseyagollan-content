@@ -8,6 +8,9 @@ syndicationTargets:
   - bluesky
 date: 2026-12-05T17:24:33-05:00
 _micropubType: h-entry
+syndication:
+  - https://social.coop/@caseyg/117736050835762464
+  - https://bsky.app/profile/caseyagollan.com/post/3n3xdujmna37d
 ---
 In yesterday's Inference Cooperative meeting the topic of onboarding came up. Should there be an orientation video?
 
