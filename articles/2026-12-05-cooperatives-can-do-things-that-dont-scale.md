@@ -11,6 +11,7 @@ _micropubType: h-entry
 syndication:
   - https://social.coop/@caseyg/117736050835762464
   - https://bsky.app/profile/caseyagollan.com/post/3n3xdujmna37d
+updated: 2026-12-05T18:10:06-05:00
 ---
 In yesterday's Inference Cooperative meeting the topic of onboarding came up. Should there be an orientation video?
 
@@ -32,4 +33,4 @@ Joining a new cooperative activates a little of a persistent question: Why? And 
 
 Another cool thing about a cooperative is that it doesn't require airtight alignment and "ruthless" prioritization. Thigns can go in many directions at once. And it can be many things to many people. So I'm excited to see both a video and a buddy system both take shape.
 
-![Line drawing of a grocery cart](https://files.caseyagollan.com/publishing/2026/12/f23d0e5e-96eb-4523-96be-27aafec46b40.png)
+![Line drawing of a grocery cart](https://files.caseyagollan.com/publishing/2026/12/e630d379-a03e-43d5-84d6-de7a869f982a.png)
