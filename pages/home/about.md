@@ -27,11 +27,9 @@ Previously, I co-founded the School for Poetic Computation, led operations at NY
 
 ## Currently
 
-I'm a Senior Manager of Engineering in IBM's Product Excellence Office, leading a team that builds AI productivity platforms for hundreds of product teams across one of the largest and oldest technology companies. Our focus: helping PMs and designers spend less time on synthesis work and more time on strategy. Recently shipped: agents for product teams, a dashboard tracking 70+ product strategy metrics, and a research library connecting 1,000+ UX insights to roadmaps.
-
-I serve on the board of the global ResearchOps Community (18,000+ practitioners) and am a member of ChaCha Club. Before IBM, I co-founded the School for Poetic Computation and led operations at NYU's AI Now Institute.
-
-Outside work: knowledge gardening in Obsidian, writing personal software, reading about alternative organizing and technology critique.
+- Finishing a semester of Public Study with the Cross-Reference Coalition. 
+- Building Otso, a set of tools for archiving your own data and publishing an indieweb site. 
+- Noodling with Sandtable, a place to play with links and connect dots with friends.
 
 ## Exploring
 
