@@ -7,6 +7,16 @@
     - Cha Cha Club
   - Management
   - School for Poetic Computation
+  - Operations
+    - ResearchOps
+      - ResearchOps Community
+      - Knowledge Management
+      - Insight Libraries
+      - [Casey Gollan on building systems for scaling research and product impact](https://www.rallyuxr.com/post/casey-gollan-on-building-systems-for-scaling-research-and-product-impact "Casey Gollan, Manager, Product Excellence at IBM, joined us for a Rally AMA on November 7 to discuss building systems for scaling research and product impact.")
+    - Systems
+      - Operations as Design
+      - Transparency
+      - Open-Source Administration
 - Technology
   - Calm technology
   - AI
@@ -36,16 +46,6 @@
     - Taxonomies
     - Linked Data
     - Metadata Systems
-- Operations
-  - ResearchOps
-    - ResearchOps Community
-    - Knowledge Management
-    - Insight Libraries
-    - [Casey Gollan on building systems for scaling research and product impact](https://www.rallyuxr.com/post/casey-gollan-on-building-systems-for-scaling-research-and-product-impact "Casey Gollan, Manager, Product Excellence at IBM, joined us for a Rally AMA on November 7 to discuss building systems for scaling research and product impact.")
-  - Systems
-    - Operations as Design
-    - Transparency
-    - Open-Source Administration
 - Design
   - Accessibility
   - Information Architecture
