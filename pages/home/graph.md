@@ -2,17 +2,12 @@
   - IBM
     - Product Excellence Office
     - AI for Product Teams
+    - Management
   - ResearchOps Community
     - ResearchOps Community Board
     - Cha Cha Club
-  - Management
   - School for Poetic Computation
   - Operations
-    - ResearchOps
-      - ResearchOps Community
-      - Knowledge Management
-      - Insight Libraries
-      - [Casey Gollan on building systems for scaling research and product impact](https://www.rallyuxr.com/post/casey-gollan-on-building-systems-for-scaling-research-and-product-impact "Casey Gollan, Manager, Product Excellence at IBM, joined us for a Rally AMA on November 7 to discuss building systems for scaling research and product impact.")
     - Systems
       - Operations as Design
       - Transparency
@@ -28,6 +23,7 @@
   - History of technology
   - Tools
     - Obsidian
+      - Knowledge Management
     - IndieKit
     - Otso
   - Open platforms
@@ -42,10 +38,7 @@
     - AI Now Institute
       - Algorithmic accountability
       - Labor and automation
-  - Knowledge management
-    - Taxonomies
-    - Linked Data
-    - Metadata Systems
+  - ResearchOps
 - Design
   - Accessibility
   - Information Architecture
@@ -75,6 +68,7 @@
     - Vera List Center
   - Institutional Critique
   - Site-Specific Installation
+  - Art Under Risk
 - Education
   - Alternative Education
   - Activism
@@ -89,7 +83,6 @@
 ## Cross-links
 <!-- Format: source -> target -->
 - ResearchOps Community Board -> ResearchOps Community
-- Obsidian -> Knowledge Management
 - DesignOps -> ResearchOps Community
 - AI for Product Teams -> Product Excellence Office
 - Work -> AI Now Institute
@@ -114,5 +107,7 @@
 - Transparent Operations -> Democratic Management
 
 ## Unconnected
+- Linked Data
+- Insight Libraries
 - SvelteKit
 - Next.js
