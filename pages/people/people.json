@@ -1,0 +1,247 @@
+{
+	"people": [
+		{
+			"id": "erin-kissane",
+			"name": "Erin Kissane",
+			"members": [
+				"@kissane.myatproto.social",
+				"@kissane@mstdn.social",
+				"@kissane@mas.to"
+			]
+		},
+		{
+			"id": "charlie-loyd",
+			"name": "Charlie Loyd",
+			"members": [
+				"@vruba.bsky.social",
+				"@vruba@everything.happens.horse"
+			]
+		},
+		{
+			"id": "tim-carmody",
+			"name": "Tim Carmody",
+			"members": [
+				"@tcarmody.bsky.social",
+				"@tim@phire.place"
+			]
+		},
+		{
+			"id": "grant-custer",
+			"name": "Grant Custer",
+			"members": [
+				"@grantcuster.com",
+				"@grantcuster@mastodon.social"
+			]
+		},
+		{
+			"id": "prof-emily-m-bender-she-her",
+			"name": "Prof. Emily M. Bender(she/her)",
+			"members": [
+				"@emilymbender@dair-community.social",
+				"@emilymbender.bsky.social"
+			]
+		},
+		{
+			"id": "mandy-brown",
+			"name": "mandy brown",
+			"members": [
+				"@aworkinglibrary@mstdn.social",
+				"@aworkinglibrary.com",
+				"aworkinglibrary.com"
+			]
+		},
+		{
+			"id": "nick-seaver",
+			"name": "Nick Seaver",
+			"members": [
+				"@nickseaver.website",
+				"@npseaver@mastodon.social"
+			]
+		},
+		{
+			"id": "alex-russell",
+			"name": "Alex Russell",
+			"members": [
+				"@slightlyoff@toot.cafe",
+				"@infrequently.org"
+			]
+		},
+		{
+			"id": "nathan-schneider",
+			"name": "Nathan Schneider",
+			"members": [
+				"@ntnsndr@social.coop",
+				"@ntnsndr.in"
+			]
+		},
+		{
+			"id": "simon-willison",
+			"name": "Simon Willison",
+			"members": [
+				"@simonwillison.net",
+				"fedi.simonwillison.net"
+			]
+		},
+		{
+			"id": "ethan-marcotte",
+			"name": "Ethan Marcotte",
+			"members": [
+				"@ethanmarcotte.com",
+				"@beep@follow.ethanmarcotte.com",
+				"follow.ethanmarcotte.com"
+			]
+		},
+		{
+			"id": "derek-caelin-is-writing-a-book",
+			"name": "Derek Caelin is writing a book",
+			"members": [
+				"@derek@social.coop",
+				"@derek@sunbeam.city"
+			]
+		},
+		{
+			"id": "jorge-arango",
+			"name": "Jorge Arango",
+			"members": [
+				"@jarango@mastodon.social",
+				"@jarango.bsky.social"
+			]
+		},
+		{
+			"id": "laurie-voss",
+			"name": "Laurie Voss",
+			"members": [
+				"@seldo@alpaca.gold",
+				"@seldo.com"
+			]
+		},
+		{
+			"id": "lynn-cherny",
+			"name": "Lynn Cherny",
+			"members": [
+				"@arnicas.bsky.social",
+				"@arnicas@mstdn.social"
+			]
+		},
+		{
+			"id": "m-r-sauter",
+			"name": "m. r. sauter",
+			"members": [
+				"@oddletters.bsky.social",
+				"@oddletters@everything.happens.horse"
+			]
+		},
+		{
+			"id": "paris-marx",
+			"name": "Paris Marx",
+			"members": [
+				"@parismarx@mastodon.online",
+				"@parismarx.com"
+			]
+		},
+		{
+			"id": "alex-hanna",
+			"name": "Alex Hanna",
+			"members": [
+				"@alexhanna.bsky.social",
+				"@alex@dair-community.social"
+			]
+		},
+		{
+			"id": "anil-dash",
+			"name": "Anil Dash",
+			"members": [
+				"@anildash@me.dm",
+				"@anildash.com"
+			]
+		},
+		{
+			"id": "ben-werdmuller",
+			"name": "Ben Werdmuller",
+			"members": [
+				"@ben@werd.social",
+				"@ben@mastodon.adida.net"
+			]
+		},
+		{
+			"id": "boris-mann",
+			"name": "Boris Mann",
+			"members": [
+				"@boris@cosocial.ca",
+				"@bmann@social.coop"
+			]
+		},
+		{
+			"id": "cabel-sasser",
+			"name": "Cabel Sasser",
+			"members": [
+				"@cabel@social.panic.com",
+				"@cabel@panic.com"
+			]
+		},
+		{
+			"id": "jason-scott",
+			"name": "Jason Scott",
+			"members": [
+				"@textfiles@mastodon.archive.org",
+				"@textfiles@digipres.club"
+			]
+		},
+		{
+			"id": "jen-lowe",
+			"name": "jen lowe",
+			"members": [
+				"@jenlowe@mastodon.social",
+				"@jenlowe.bsky.social"
+			]
+		},
+		{
+			"id": "maggie-appleton",
+			"name": "Maggie Appleton",
+			"members": [
+				"@maggie@indieweb.social",
+				"@maggieappleton.com"
+			]
+		},
+		{
+			"id": "toby-rogers",
+			"name": "Toby Rogers",
+			"members": [
+				"@tobyrogers.pm",
+				"@tobiasrogers@hachyderm.io"
+			]
+		},
+		{
+			"id": "dan-gillmor",
+			"name": "Dan Gillmor",
+			"members": [
+				"@dangillmor.bsky.social",
+				"@dangillmor@mastodon.social"
+			]
+		},
+		{
+			"id": "simon-cox-seo",
+			"name": "Simon Cox :SEO:",
+			"members": [
+				"@simoncox.com",
+				"@simoncox@seocommunity.social"
+			]
+		},
+		{
+			"id": "the-new-york-times",
+			"name": "The New York Times",
+			"members": [
+				"@nytimes.com",
+				"nytimes.com"
+			]
+		},
+		{
+			"id": "wakest",
+			"name": "wakest ⁂",
+			"members": [
+				"@liaizon@social.wake.st",
+				"@liaizon@wake.st"
+			]
+		}
+	]
+}
