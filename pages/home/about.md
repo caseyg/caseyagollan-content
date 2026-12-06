@@ -1,14 +1,18 @@
 ---
-bio: Senior Manager of Engineering at IBM, building AI productivity platforms. Previously co-founded the School for Poetic Computation.
+bio: Artist, teacher, and technologist based in New York
 links:
-  - label: Mastodon
+  - label: 🐘 Mastodon
     href: https://social.coop/@caseyg
-  - label: Bluesky
+  - label: 🦋 Bluesky
     href: https://bsky.app/profile/caseyagollan.com
-  - label: GitHub
+  - label: 🐙 GitHub
     href: https://github.com/caseyg
-  - label: Wiki
+  - label: 🕸️ Wiki
     href: https://cag.wiki/
+  - label: 💼 LinkedIn
+    href: https://www.linkedin.com/in/casey-gollan
+  - label: 📆 Cal
+    href: https://cal.com/caseyg
 ---
 
 ## About Casey
