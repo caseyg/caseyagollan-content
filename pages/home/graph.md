@@ -110,4 +110,3 @@
 - Linked Data
 - Insight Libraries
 - SvelteKit
-- Next.js
