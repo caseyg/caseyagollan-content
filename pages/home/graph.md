@@ -73,6 +73,8 @@
     - Cooper Union
     - Whitney Museum
     - Vera List Center
+  - Institutional Critique
+  - Site-Specific Installation
 - Education
   - Alternative Education
   - Activism
@@ -93,6 +95,8 @@
 - Work -> AI Now Institute
 - Education -> Cooper Union
 - Education -> School for Poetic Computation
+- Systems design -> Governance
+- Institutions -> Institutional Critique
 - AI Agents for Product Teams -> AI Agents
 - Product Strategy Dashboard -> Knowledge Graphs
 - Sr. Engineering Manager -> Engineering Management
