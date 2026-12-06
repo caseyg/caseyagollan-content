@@ -20,9 +20,6 @@
     - Obsidian
     - IndieKit
     - Otso
-    - Web frameworks
-      - SvelteKit
-      - Next.js
   - Open platforms
     - Portable
       - Data Transfer Initiative
@@ -111,3 +108,7 @@
 - Computational Design -> AI Agents
 - Open-Source Administration -> Platform Cooperatives
 - Transparent Operations -> Democratic Management
+
+## Unconnected
+- SvelteKit
+- Next.js
