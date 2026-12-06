@@ -8,7 +8,7 @@ summary: The homepage is a front page now, with recent writing and notes above
   social copies and Webmentions by itself again. Tables grew areas, history
   and calls, then moved out to sandtable.place, and live cursors are gone.
 category: changelog
-draft: false
+draft: true
 ---
 
 ## Homepage
