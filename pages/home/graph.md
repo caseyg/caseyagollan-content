@@ -56,8 +56,6 @@
 - Art
   - Publishing
     - Networked Publishing
-  - Teaching
-    - Projects: The Cooper Union
   - Activism
     - Cooper Union occupation
     - Free education movement
@@ -77,6 +75,8 @@
     - Democratic management
     - Facilitation
   - Cross-Reference Coalition
+- Teaching
+  - Projects: The Cooper Union
 
 ---
 
