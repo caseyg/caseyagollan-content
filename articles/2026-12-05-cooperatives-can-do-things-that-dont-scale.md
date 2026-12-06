@@ -11,10 +11,12 @@ _micropubType: h-entry
 syndication:
   - https://social.coop/@caseyg/117736050835762464
   - https://bsky.app/profile/caseyagollan.com/post/3n3xdujmna37d
-updated: 2026-12-05T20:13:44-05:00
+updated: 2026-12-05T20:20:04-05:00
 featured:
   - https://files.caseyagollan.com/publishing/2026/12/e630d379-a03e-43d5-84d6-de7a869f982a.png
 ---
+![Line drawing of a grocery cart](https://files.caseyagollan.com/publishing/2026/12/e630d379-a03e-43d5-84d6-de7a869f982a.png)
+
 In yesterday's Inference Cooperative meeting the topic of onboarding came up. Should there be an orientation video?
 
 Probably, yes! But also, I was reminded of something from another co-op I am part of which surprised me when I first learned about it:
@@ -34,5 +36,3 @@ The discussion turned to excitement about a potential buddy system: facilitating
 Joining a new cooperative activates a little of a persistent question: Why? And one reason I remembered yesterday is this: cooperatives can do things that don't scale. And there aren't enough spaces like that.
 
 Another cool thing about a cooperative is that it doesn't require airtight alignment and "ruthless" prioritization. Thigns can go in many directions at once. And it can be many things to many people. So I'm excited to see both a video and a buddy system both take shape.
-
-![Line drawing of a grocery cart](https://files.caseyagollan.com/publishing/2026/12/e630d379-a03e-43d5-84d6-de7a869f982a.png)
