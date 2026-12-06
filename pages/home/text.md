@@ -6,9 +6,9 @@
       - Alexander
     - Gollan!
   - ![sisu](https://files.caseyagollan.com/publishing/2026/12/b8064f12-5021-4a25-af5e-7fd8f6f62f81.gif)
-    - 🪨 * p.s. About the rocks. These are the
-    - "Monument to Finnish Sisu". 🇫🇮
-      - "Monument to Finnish Sisu". 🇫🇮
+    - About the rocks...these are the
+    - "Monument to Finnish Sisu". ![sisu](https://files.caseyagollan.com/publishing/2026/12/b8064f12-5021-4a25-af5e-7fd8f6f62f81.gif)
+      - "Monument to Finnish Sisu".
       - As an anonymous internet user once asked, on a now defunct blogspot:
         - ![sisu](https://files.caseyagollan.com/publishing/2026/12/e3c7762a-20fe-4850-85a1-bd861c3b5b43.jpg) "What is so compelling about this pile of rocks that would inspire me to look at this picture so many times on any given day?"
           - Sisu is a word from the Finnish language that is
