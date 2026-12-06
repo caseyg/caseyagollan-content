@@ -6,6 +6,7 @@
     - ResearchOps Community Board
     - Cha Cha Club
   - Management
+  - School for Poetic Computation
 - Technology
   - Calm technology
   - AI
@@ -81,6 +82,7 @@
     - Platform cooperatives
     - Democratic management
     - Facilitation
+  - Cross-Reference Coalition
 
 ---
 
@@ -90,6 +92,9 @@
 - Obsidian -> Knowledge Management
 - DesignOps -> ResearchOps Community
 - AI for Product Teams -> Product Excellence Office
+- Work -> AI Now Institute
+- Education -> Cooper Union
+- Education -> School for Poetic Computation
 - AI Agents for Product Teams -> AI Agents
 - Product Strategy Dashboard -> Knowledge Graphs
 - Sr. Engineering Manager -> Engineering Management
