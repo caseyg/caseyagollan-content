@@ -7,7 +7,7 @@ post-status:
   - published
 date: 2026-12-06T23:42:54-05:00
 _micropubType: h-entry
-updated: 2026-12-06T23:58:25-05:00
+updated: 2026-12-07T00:00:55-05:00
 _micropubPreviousUrls:
   - /2026/12/06/stealing-fonts-from-ai-labs-4839b187/
 ai-attribution:
@@ -91,7 +91,7 @@ Ultimately, ChatGPT was my willing accomplice:
 
 <figure><img src="https://files.caseyagollan.com/publishing/2026/12/aacb2481-06f4-4db2-ab22-e4b93c048b5c.png" alt="Screenshot 2026-12-06 at 5.51.54 PM"><figcaption>ChatGPT uploading Anthropic's proprietary webfonts to my website.</figcaption></figure>
 
-LLM benchmarks are not very meaningful. Given that they can be gamed or overfitted to, but I do like two of them, mostly because it is hard to tell if they are a joke or not:
+LLM benchmarks are not very meaningful, given that they can be gamed or overfitted to. But I do like two of them, mostly because it is hard to tell if they are a joke or not:
 
 [SnitchBench](https://www.snitchbench.com/) measures which models are most likely to attempt to contact the authorities or the media if asked to break a law. And sure enough a previous generation of Claude is up there!
 
