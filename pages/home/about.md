@@ -33,7 +33,7 @@ Previously, I co-founded the School for Poetic Computation, led operations at NY
 
 ## Exploring
 
-- **Enterprise-scale AI design and deployment** — Shipping agents, dashboards, and integrations within IBM. Building a deeper understanding of the unique affordances, possibilities, and limitations of applied AI with each release.
-- **Open platforms** — Writing and speaking about the need for interoperable systems in enterprise product development. Keeping an eye on platforms that prioritize data ownership, integration, and extensibility over vendor lock-in.
-- **Local-first, decentralized, and indieweb software** — Using Obsidian for local-first knowledge mangement and IndieKit for social publishing and catchement. Prototyping Otso, a set of tools for greater data ownership and agency. Always interested in trying opinionated new software.
-- **Operations as design** — Advocating for the (often) invisible "work behind the work": building the systems, culture, and practices that set teams up for success at scale. Researching organizational design and politics across large and old institutions.
+- **Local-first, decentralized, and indieweb software** — Using Obsidian for local-first knowledge mangement, [Otso](https://otso.run/) for data archiving and indieweb publishing, and continuing to iterate on this website (see: [changelog](https://caseyagollan.com/tags/changelog)). Always interested in trying opinionated new software.
+- **Applied AI&#32;** — Riding the wave and building a deeper understanding of the unique affordances, possibilities, and limitations.
+- **Open platforms** — Writing and speaking about the need for interoperable systems design. Interested in platforms that are doing things related to data ownership, integration, and extensibility > vendor lock-in.
+- **"Inhabiting the ruins"** — Researching large, old, weird institutions.
