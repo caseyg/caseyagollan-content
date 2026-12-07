@@ -7,11 +7,9 @@ post-status:
   - published
 date: 2026-12-06T23:42:54-05:00
 _micropubType: h-entry
-updated: 2026-12-06T23:46:00-05:00
+updated: 2026-12-06T23:50:33-05:00
 _micropubPreviousUrls:
   - /2026/12/06/stealing-fonts-from-ai-labs-4839b187/
-ai-attribution:
-  - AIA Eh v1.0
 ---
 Because I work in tech but didn't study computer science or business, about exactly half the people I know see the letters "AI" and recoil in horror. Most thinkers I admire have by this point published AI statements explaining why they *don't touch the stuff*. I think this is cool and righteous. I share a lot of the disgust! But for various reasons ("cognitive surrender"? "ethical fade"? addictive personality? just following orders?) I do work with AI a lot. Which keeps me attending to its qualities and consequences.
 
@@ -45,7 +43,7 @@ I like the way that iA Writer implements what they call "[*Authorship in Times o
 
 <figure><img src="https://files.caseyagollan.com/publishing/2026/12/2e51c227-685f-4e6b-b3be-2fd277d6f76e.webp" alt="Authorship showing three separate word counts: two humans and one AI in iA Writer for iPad"><figcaption>Authorship showing three separate word counts: two humans and one AI in <a href="https://ia.net/writer/support/editor/authorship/authorship-ipad">iA Writer for iPad</a></figcaption></figure>
 
-With the help of Claude, I wanted to implement this kind of authorship mark on my own website. Especially considering that this website (unlike the websites of most people I respect) is not a safe space where you can rest assured that every word is human-authored. For example: I have been using AI to generate [changelogs](https://caseyagollan.com/tags/changelog), which I find too tedious to get done any other way, and I know it's bad but they mostly serve as reminders to you myself about where I left off. And [image descriptions](https://caseyagollan.com/tags/g9x) which are also bad but also interesting and would've been an impractical task for a backlog of 1,030 photographs. Would these have been better left where I left off in 2020: "`IMG_0118`" than the 2026 extrusion: "<ai by="Claude Opus 5.5">Feet in white sneakers and green socks on a sidewalk</ai>"? I don't know? But it was uncomfortable and confusing for me to start seeing synthetic texts I had generated next to something that I had recently written without AI. 
+With the help of Claude, I wanted to implement this kind of authorship mark on my own website. Especially considering that this website (unlike the websites of most people I respect) is not a safe space where you can rest assured that every word is human-authored. For example: I have been using AI to generate [changelogs](https://caseyagollan.com/tags/changelog), which I find too tedious to get done any other way, and I know it's bad but they mostly serve as reminders to myself about where I left off. And [image descriptions](https://caseyagollan.com/tags/g9x) (which are also bad) ((but also interesting??)) and would've been an impractical task for a backlog of 1,030 photographs. Would "`IMG_0118`" have been better left as it was in 2020, than its 2026 extrusion: "<ai by="Claude Opus 5.5">Feet in white sneakers and green socks on a sidewalk</ai>"? I don't know? But it was uncomfortable and confusing for me to start seeing synthetic texts I had generated next to things that I had recently written without AI.
 
 There are a bunch of different AI labels and attribution concepts out there (which is something that I will get into in another post soon). But for today I thought it would be fun to bring in an element of collage to my generated texts. iA Writer isn't really directly a collage, but in some ways it alludes to it in how it *unflattens* text with disjointed colors and gradients specific to each author and non-author. Unlike iA Writer which allows you to choose colors for authorship, I decided to try displaying extruded text in the vernacular of its own brand. I wanted to embarrass myself a little bit by embedding logos each time I use synthetic text, as a reminder that these are *corporations* speaking. I also added a slight blur to the text, as a way of giving pause. A loading state, or a placeholder awaiting something else. I already feel a little encouraged by this aesthetically to eventually accomplish the unblurring of my synthetic text. Which is a motivating side effect.
 
