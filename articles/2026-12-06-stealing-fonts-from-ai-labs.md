@@ -7,7 +7,7 @@ post-status:
   - published
 date: 2026-12-06T23:42:54-05:00
 _micropubType: h-entry
-updated: 2026-12-06T23:53:31-05:00
+updated: 2026-12-06T23:55:55-05:00
 _micropubPreviousUrls:
   - /2026/12/06/stealing-fonts-from-ai-labs-4839b187/
 ai-attribution:
@@ -71,7 +71,7 @@ There is some debate online as to why these companies are commissioning typeface
 
 While Google's fonts are [openly available](https://fonts.google.com/specimen/Google+Sans+Flex?preview.script=Latn) so that, to quote Giltsoff, "*if for some reason you want to look like Google you can do that,*" OpenAI's and Anthropic's are not. But what can't an agent kludge its way through these days?
 
-Well, as it turns out, an agent can't steal fonts from an AI Lab. In response to my ask:
+Well, as it turns out, an agent can't steal fonts from an AI lab. In response to my ask:
 
 > Extract the fonts OpenAI Sans and Anthropic Sans and display text in those if text is generated from those LLMs
 
