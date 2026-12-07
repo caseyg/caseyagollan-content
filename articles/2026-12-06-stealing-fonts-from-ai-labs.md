@@ -14,6 +14,209 @@ ai-attribution:
   - AIA Ph v1.0
 featured:
   - https://files.caseyagollan.com/publishing/2026/12/43db1d19-c56a-4823-961e-1b837aa2e668.png
+syndication-photo:
+  - value: https://files.caseyagollan.com/publishing/2026/12/43db1d19-c56a-4823-961e-1b837aa2e668.png
+    alt: An example of a paragraph authored by Casey and 6 AI models
+  - value: https://files.caseyagollan.com/publishing/2026/12/568b5c59-8e02-436d-a60e-a86fcf80380b.jpg
+    alt: The Hound of the Baskervilles (1939)
+  - value: https://files.caseyagollan.com/publishing/2026/12/072a9afc-531b-4646-9310-b07e4fa6c379.png
+    alt: amazon-vgt3
+  - value: https://files.caseyagollan.com/publishing/2026/12/4b295f67-baf7-4aaa-9e95-7f38484c5668.png
+    alt: Collages by Grant Custer
+  - value: https://files.caseyagollan.com/publishing/2026/12/146393f8-7c01-47de-97a0-6ad1d845b101.png
+    alt: Two screenshots showing copy-and-pasting AI-generated text into IA Writer.
+  - value: https://files.caseyagollan.com/publishing/2026/12/1bbd2fc9-cb83-49fd-a6b2-6d23c973b6c6.png
+    alt: Help for iA Writer's Authorship feature
+  - value: https://files.caseyagollan.com/publishing/2026/12/2e51c227-685f-4e6b-b3be-2fd277d6f76e.webp
+    alt: "Authorship showing three separate word counts: two humans and one AI in iA
+      Writer for iPad"
+  - value: https://files.caseyagollan.com/publishing/2026/12/fa11cb12-33cf-42a0-b2e9-e411a76226b6.png
+    alt: Screenshot 2026-12-06 at 5.48.33 PM
+  - value: https://files.caseyagollan.com/publishing/2026/12/e2c07d9e-1733-489c-bf3c-6710d06cfdee.png
+    alt: Screenshot 2026-12-06 at 5.49.53 PM
+  - value: https://files.caseyagollan.com/publishing/2026/12/54622d2c-3af2-4635-85ad-d7665262b4cd.png
+    alt: Gemini refusing to extract proprietary webfonts for OpenAI and Anthropic.
+  - value: https://files.caseyagollan.com/publishing/2026/12/b82c3c5f-e250-4203-885c-90b30e95d5f8.png
+    alt: IMG_8562
+  - value: https://files.caseyagollan.com/publishing/2026/12/aacb2481-06f4-4db2-ab22-e4b93c048b5c.png
+    alt: Screenshot 2026-12-06 at 5.51.54 PM
+  - https://files.caseyagollan.com/publishing/2026/12/991701d6-528a-468a-b84a-b112603cfa05.png
+syndication-photo-post:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 6
+  - 6
+  - 6
+  - 8
+  - 10
+  - 10
+  - 10
+  - 11
+  - 11
+syndication-thread-bluesky:
+  - '[Content Warning: Some AI] I wrote about "Stealing fonts from AI labs":
+    https://caseyagollan.com/2026/12/06/stealing-fonts-from-ai-labs/'
+  - "In a world of \"Claudisms\" and textual sameness, I've found myself
+    craving...ransom notes?\r
+
+    \r
+
+    It's funny that cut-and-paste ransom notes were, in the movies, a way to
+    avoid the incriminating individuality of handwriting."
+  - "To an AI lab, the origin of any given combination of words is highly
+    secretive information and the evidence must pretty much always be destroyed.
+    (Photo cred: @emanuelmaiberg.bsky.social @404media.co )"
+  - "In particular I’ve been excited by @grantcuster.com's collages, which are
+    just so infinitely higher fidelity than any other stream of reading-thinking
+    on the internet that I've come across in recent memory:
+    https://collages.grantcuster.com\r
+
+    \r
+
+    I mean, wow! I can really FEEL it. "
+  - "Do you know what I mean? It's not surprising in a time of flatness that to
+    create something so vivid essentially requires creating your own tabletop
+    computer from scratch: https://tabletop.grantcuster.com"
+  - "Technologies have (unstated) politics, and some of those politics in 2026
+    are things like: flattening, standardization, obfuscation."
+  - I like the way that @writer.ia.net implements what they call "Authorship in
+    Times of Artificial Intelligence". They were really early to addressing the
+    problem that is now known ubiquitously as "Slop", having launched the
+    feature in November 2023.
+  - I wanted to implement this kind of authorship mark on my own website.
+    Especially considering that my website (unlike the websites of most people I
+    respect) is not a safe space where you can rest assured that every word is
+    human-authored.
+  - Unlike iA Writer, which allows you to choose colors for authorship, I
+    decided to try displaying extruded text in the vernacular of its own brand.
+    I wanted to embarrass myself a little bit by embedding logos each time I use
+    synthetic text, as a reminder that these are corporations speaking.
+  - This comparison on the typographic "voice of an agent" by
+    @jakegiltsoff.bsky.social was a delightful starting point
+    https://maketypework.com/the-voice-of-an-agent
+  - "As it turns out, an agent can't steal fonts from an AI lab.\r
+
+    \r
+
+    Claude scolded back: \"a public URL isn't permission to redistribute\". \r
+
+    \r
+
+    And responded in a Bartleby-esque tone that it would rather not upload its
+    fonts to my server. \r
+
+    \r
+
+    Others refused too."
+  - Ultimately, ChatGPT was my willing accomplice. It tops Felony Bench, a
+    measure of illegal activity per AI lab. So I guess it makes sense.
+  - "Part of me is happy for the typographers.\r
+
+    \r
+
+    But it is cognitively dissonant to interact with products built on the
+    \"largest theft of labor in human history\" which also somehow lecture you
+    about intellectual property.\r
+
+    \r
+
+    So I took a little bit of pleasure in practicing \"semi-capitulated
+    calisthetics\"."
+syndication-thread-mastodon:
+  - '[Content Warning: Some AI] I wrote about "Stealing fonts from AI labs":
+    https://caseyagollan.com/2026/12/06/stealing-fonts-from-ai-labs/'
+  - "In a world of \"Claudisms\" and textual sameness, I've found myself
+    craving...ransom notes?\r
+
+    \r
+
+    It's funny that cut-and-paste ransom notes were, in the movies, a way to
+    avoid the incriminating individuality of handwriting."
+  - "To an AI lab, the origin of any given combination of words is highly
+    secretive information and the evidence must pretty much always be destroyed.
+    (Photo cred: @emanuelmaiberg@mastodon.social @404mediaco@mastodon.social )"
+  - "In particular I’ve been excited by @grantcuster@mastodon.social's collages,
+    which are just so infinitely higher fidelity than any other stream of
+    reading-thinking on the internet that I've come across in recent memory:
+    https://collages.grantcuster.com\r
+
+    \r
+
+    I mean, wow! I can really FEEL it. "
+  - "Do you know what I mean? It's not surprising in a time of flatness that to
+    create something so vivid essentially requires creating your own tabletop
+    computer from scratch: https://tabletop.grantcuster.com"
+  - "Technologies have (unstated) politics, and some of those politics in 2026
+    are things like: flattening, standardization, obfuscation."
+  - I like the way that @ia@mastodon.online Writer implements what they call
+    "Authorship in Times of Artificial Intelligence". They were really early to
+    addressing the problem that is now known ubiquitously as "Slop", having
+    launched the feature in November 2023.
+  - I wanted to implement this kind of authorship mark on my own website.
+    Especially considering that my website (unlike the websites of most people I
+    respect) is not a safe space where you can rest assured that every word is
+    human-authored.
+  - Unlike iA Writer, which allows you to choose colors for authorship, I
+    decided to try displaying extruded text in the vernacular of its own brand.
+    I wanted to embarrass myself a little bit by embedding logos each time I use
+    synthetic text, as a reminder that these are corporations speaking.
+  - This comparison on the typographic "voice of an agent" by
+    @jakegiltsoff@mastodon.social was a delightful starting point
+    https://maketypework.com/the-voice-of-an-agent
+  - "As it turns out, an agent can't steal fonts from an AI lab.\r
+
+    \r
+
+    Claude scolded back: \"a public URL isn't permission to redistribute\". And
+    responded in a Bartleby-esque tone that it would rather not upload its fonts
+    to my server. \r
+
+    \r
+
+    Others refused too."
+  - Ultimately, ChatGPT was my willing accomplice. It tops Felony Bench, a
+    measure of illegal activity per AI lab. So I guess it makes sense.
+  - "Part of me is happy for the typographers.\r
+
+    \r
+
+    But it is cognitively dissonant to interact with products built on the
+    \"largest theft of labor in human history\" which also somehow lecture you
+    about intellectual property.\r
+
+    \r
+
+    So I took a little bit of pleasure in practicing \"semi-capitulated
+    calisthetics\"."
+syndication:
+  - https://bsky.app/profile/caseyagollan.com/post/3n42jhygwhwpo
+  - https://bsky.app/profile/caseyagollan.com/post/3n42jhygwzugy
+  - https://bsky.app/profile/caseyagollan.com/post/3n42jhygy3pcn
+  - https://bsky.app/profile/caseyagollan.com/post/3n42jhygz3vtz
+  - https://bsky.app/profile/caseyagollan.com/post/3n42jhyh2nh3h
+  - https://bsky.app/profile/caseyagollan.com/post/3n42jhyh3j6el
+  - https://bsky.app/profile/caseyagollan.com/post/3n42jhyh3xx3d
+  - https://bsky.app/profile/caseyagollan.com/post/3n42jhyh4wac6
+  - https://bsky.app/profile/caseyagollan.com/post/3n42jhyh64mxl
+  - https://bsky.app/profile/caseyagollan.com/post/3n42jhyh7iqtf
+  - https://bsky.app/profile/caseyagollan.com/post/3n42jhyha3azk
+  - https://bsky.app/profile/caseyagollan.com/post/3n42jhyhatzcu
+  - https://bsky.app/profile/caseyagollan.com/post/3n42jhyhcdqae
+  - https://social.coop/@caseyg/117743479808738060
+  - https://social.coop/@caseyg/117743479874669653
+  - https://social.coop/@caseyg/117743479977882549
+  - https://social.coop/@caseyg/117743480114163858
+  - https://social.coop/@caseyg/117743480134857505
+  - https://social.coop/@caseyg/117743480152348875
+  - https://social.coop/@caseyg/117743480404963693
+  - https://social.coop/@caseyg/117743480431167139
+  - https://social.coop/@caseyg/117743480503066275
+  - https://social.coop/@caseyg/117743480531648192
+  - https://social.coop/@caseyg/117743480720925705
+  - https://social.coop/@caseyg/117743480830986603
+  - https://social.coop/@caseyg/117743480850112568
 ---
 Because I work in tech but didn't study computer science or business, about exactly half the people I know see the letters "AI" and recoil in horror. Most thinkers I admire have by this point published AI statements explaining why they *don't touch the stuff*. I think this is cool and righteous. I share a lot of the disgust! But for various reasons ("cognitive surrender"? "ethical fade"? addictive personality? just following orders?) I do work with AI a lot. Which keeps me attending to its qualities and consequences.
 
