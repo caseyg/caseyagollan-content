@@ -3,11 +3,14 @@ date: 2026-11-27T17:30:00-05:00
 title: 2026-11-27 Changelog
 summary: Live cursors and cursor chat on every page. The site is now an MCP
   server, so Claude can search it, read my saves, and open a table as a live
-  canvas. The chat gained skills, a model switcher, archiving, and one call
-  that maps everything I saved in a week onto a table. The site keeps a
-  private, searchable copy of my Readwise, Raindrop and Are.na.
+  canvas. The chat gained skills, a model switcher, archiving, and one call that
+  maps everything I saved in a week onto a table. The site keeps a private,
+  searchable copy of my Readwise, Raindrop and Are.na.
 category: changelog
 draft: false
+ai-attribution:
+  - AIA EAI v1.0
+updated: 2026-12-07T00:19:04-05:00
 ---
 
 ## Live cursors
