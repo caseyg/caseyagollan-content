@@ -1,6 +1,5 @@
 ---
 title: Stealing fonts from AI labs
-summary: Anarchist calisthetics
 _micropubContentFormat: markdown
 category:
   - ai
@@ -8,6 +7,7 @@ post-status:
   - published
 date: 2026-12-06T23:42:54-05:00
 _micropubType: h-entry
+updated: 2026-12-06T23:43:57-05:00
 ---
 Because I work in tech but didn't study computer science or business, about exactly half the people I know see the letters "AI" and recoil in horror. Most thinkers I admire have by this point published AI statements explaining why they *don't touch the stuff*. I think this is cool and righteous. I share a lot of the disgust! But for various reasons ("cognitive surrender"? "ethical fade"? addictive personality? just following orders?) I do work with AI a lot. Which keeps me attending to its qualities and consequences.
 
