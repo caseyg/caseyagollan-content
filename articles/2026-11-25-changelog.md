@@ -10,6 +10,8 @@ summary: An AI chat that follows me around the site, with tools for searching,
   type.
 category: changelog
 draft: false
+ai-attribution:
+  - AIA EAI v1.0
 ---
 
 ## Chat

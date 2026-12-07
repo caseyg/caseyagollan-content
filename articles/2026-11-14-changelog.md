@@ -8,6 +8,8 @@ summary: A post composer at /new and a rebuilt edit page, so I can write, edit
   site search, post type filters, a much faster library, and branch previews.
 category: changelog
 draft: false
+ai-attribution:
+  - AIA EAI v1.0
 ---
 
 ## Publishing
