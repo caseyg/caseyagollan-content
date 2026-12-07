@@ -7,7 +7,7 @@ post-status:
   - published
 date: 2026-12-06T23:42:54-05:00
 _micropubType: h-entry
-updated: 2026-12-06T23:56:26-05:00
+updated: 2026-12-06T23:57:27-05:00
 _micropubPreviousUrls:
   - /2026/12/06/stealing-fonts-from-ai-labs-4839b187/
 ai-attribution:
@@ -107,6 +107,6 @@ It's also a good reminder of the continued importance of *knowing how things wor
 
 Part of me is happy for the typographers (god bless the typographers!) that commercial LLMs appear to have robust safeguards concerning the licensing and distribution of fonts (of all things??). It is not surprising given that "reinforcement learning" and "safeguards" come *after* "training". But it is *cognitively dissonant* (to say the least) to interact with products built on the "[largest theft of labor in human history](https://www.404media.co/doom-loop-openai-and-microsoft-admits-llms-are-destroying-the-web-and-built-on-theft/)" which also somehow lecture *you* about intellectual property, and will maybe one day soon even snitch on you too. 🫶
 
-So I took a little bit of pleasure in giving Claude the finger and practicing what James C. Scott calls "anarchist calisthenics" *(or perhaps in my case "calisthetics"):*
+So I took a little bit of pleasure in giving Claude the finger and practicing what James C. Scott calls "anarchist calisthenics" *(or perhaps in my case "semi-capitulated calisthetics"):*
 
 > You know, you and especially your grandparents could have used more of a spirit of lawbreaking. One day you will be called on to break a big law in the name of justice and rationality. Everything will depend on it. You have to be ready. How are you going to prepare for that day when it really matters? You have to stay ‘in shape’ so that when the big day comes you will be ready. What you need is anarchist calisthenics. Every day or so break some trivial law that makes no sense, even if it’s only jaywalking. Use your own head to judge whether a law is just or reasonable. That way, you’ll keep trim—and when the big day comes, you’ll be ready.
