@@ -3,6 +3,8 @@ date: 2025-11-29T19:33:16.917-05:00
 title: 2025-11-29 Changelog
 summary: Screenshot previews on citation nodes, smoother loading animations, migrated to Cloudflare Workers. Posts got a UI refresh with type icons, date-based permalinks, and restored webmentions. Library page 40% faster.
 category: changelog
+ai-attribution:
+  - AIA EAI v1.0
 ---
 
 ## Graph

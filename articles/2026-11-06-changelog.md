@@ -11,6 +11,8 @@ draft: false
 syndication:
   - https://bsky.app/profile/caseyagollan.com/post/3mzoozs6d4tqh
   - https://social.coop/@caseyg/117572962830652076
+ai-attribution:
+  - AIA EAI v1.0
 ---
 
 ## Publishing
