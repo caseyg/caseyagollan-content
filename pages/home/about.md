@@ -27,9 +27,9 @@ Previously, I co-founded the School for Poetic Computation, led operations at NY
 
 ## Currently
 
-- Finishing a semester of Public Study with the Cross-Reference Coalition. 
-- Building Otso, a set of tools for archiving your own data and publishing an indieweb site. 
-- Noodling with Sandtable, a place to play with links and connect dots with friends.
+- Finishing a semester of [Public Study](https://crc.metro.org/course/public-study/) with the [Cross-Reference Coalition](https://crc.metro.org/).
+- Building [Otso](https://otso.run), a set of tools for archiving your own data and publishing an [Indieweb](https://indieweb.org/) site.
+- Noodling with [Sandtable](https://sandtable.place/), a place to play with links and connect dots with friends.
 
 ## Exploring
 
