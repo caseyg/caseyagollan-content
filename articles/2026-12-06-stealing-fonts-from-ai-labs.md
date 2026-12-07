@@ -7,11 +7,13 @@ post-status:
   - published
 date: 2026-12-06T23:42:54-05:00
 _micropubType: h-entry
-updated: 2026-12-07T00:00:55-05:00
+updated: 2026-12-07T00:06:50-05:00
 _micropubPreviousUrls:
   - /2026/12/06/stealing-fonts-from-ai-labs-4839b187/
 ai-attribution:
   - AIA Ph v1.0
+featured:
+  - https://files.caseyagollan.com/publishing/2026/12/43db1d19-c56a-4823-961e-1b837aa2e668.png
 ---
 Because I work in tech but didn't study computer science or business, about exactly half the people I know see the letters "AI" and recoil in horror. Most thinkers I admire have by this point published AI statements explaining why they *don't touch the stuff*. I think this is cool and righteous. I share a lot of the disgust! But for various reasons ("cognitive surrender"? "ethical fade"? addictive personality? just following orders?) I do work with AI a lot. Which keeps me attending to its qualities and consequences.
 
