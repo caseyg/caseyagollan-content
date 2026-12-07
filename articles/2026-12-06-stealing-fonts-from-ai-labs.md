@@ -7,7 +7,7 @@ post-status:
   - published
 date: 2026-12-06T23:42:54-05:00
 _micropubType: h-entry
-updated: 2026-12-07T00:06:50-05:00
+updated: 2026-12-07T01:22:49-05:00
 _micropubPreviousUrls:
   - /2026/12/06/stealing-fonts-from-ai-labs-4839b187/
 ai-attribution:
@@ -308,7 +308,7 @@ While [Felony Bench](https://www.felonybench.com/) measures unique instances of 
 
 So I guess it makes sense that ChatGPT helped me out in a pinch.
 
-It's also a good reminder of the continued importance of *knowing how things work*. Without some understanding of CSS and webfonts. I don't think I would've been able to locate and download the files myself, or phrase my question in generic and technical-enough language to reframe what I was doing as "serving from a bucket" some files I already had, vs. extracting something which may be spiraled-about as intellectual property.
+It's also a good reminder of the continued importance of *knowing how things work*. Without some understanding of CSS and webfonts I don't think I would've been able to locate and download the files myself, or phrase my question in generic-sounding-but-technical-enough language to reframe what I was doing as "serving from a bucket" some files I already had, vs. extracting something which may be spiraled-about as intellectual property.
 
 Part of me is happy for the typographers (god bless the typographers!) that commercial LLMs appear to have robust safeguards concerning the licensing and distribution of fonts (of all things??). It is not surprising given that "reinforcement learning" and "safeguards" come *after* "training". But it is *cognitively dissonant* (to say the least) to interact with products built on the "[largest theft of labor in human history](https://www.404media.co/doom-loop-openai-and-microsoft-admits-llms-are-destroying-the-web-and-built-on-theft/)" which also somehow lecture *you* about intellectual property, and will maybe one day soon even snitch on you too. 🫶
 
