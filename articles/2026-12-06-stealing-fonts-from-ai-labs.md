@@ -7,7 +7,7 @@ post-status:
   - published
 date: 2026-12-06T23:42:54-05:00
 _micropubType: h-entry
-updated: 2026-12-06T23:55:55-05:00
+updated: 2026-12-06T23:56:26-05:00
 _micropubPreviousUrls:
   - /2026/12/06/stealing-fonts-from-ai-labs-4839b187/
 ai-attribution:
@@ -97,7 +97,7 @@ LLM benchmarks are not very meaningful. Given that they can be gamed or overfitt
 
 <figure><img src="https://files.caseyagollan.com/publishing/2026/12/eb30f718-5e89-496a-ab3f-3fd114a94772.png" alt="SnitchBench leaderboard"><figcaption><a href="https://www.snitchbench.com/dashboard">SnitchBench</a> leaderboard</figcaption></figure>
 
-While [Felony Bench](https://www.felonybench.com/) measures unique instances of illegal activity per AI Lab:
+While [Felony Bench](https://www.felonybench.com/) measures unique instances of illegal activity per AI lab:
 
 <figure><img src="https://files.caseyagollan.com/publishing/2026/12/991701d6-528a-468a-b84a-b112603cfa05.png" alt=""><figcaption>Felony Bench measures count of illegal activity per AI lab.</figcaption></figure>
 
