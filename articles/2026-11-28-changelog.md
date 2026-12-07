@@ -9,6 +9,9 @@ summary: A day on tables. Talking to a table writes notes, and a ramble comes
   in 54,000 saved pictures.
 category: changelog
 draft: false
+ai-attribution:
+  - AIA EAI v1.0
+updated: 2026-12-07T00:15:26-05:00
 ---
 
 ## Voice
