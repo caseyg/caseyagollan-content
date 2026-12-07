@@ -11,9 +11,11 @@ _micropubType: h-entry
 syndication:
   - https://social.coop/@caseyg/117736050835762464
   - https://bsky.app/profile/caseyagollan.com/post/3n3xdujmna37d
-updated: 2026-12-05T23:31:38-05:00
+updated: 2026-12-07T01:10:33-05:00
 featured:
   - https://files.caseyagollan.com/publishing/2026/12/e630d379-a03e-43d5-84d6-de7a869f982a.png
+ai-attribution:
+  - AIA Eh v1.0
 ---
 <figure class="align-right"><img src="https://files.caseyagollan.com/publishing/2026/12/e630d379-a03e-43d5-84d6-de7a869f982a.png" alt="Line drawing of a grocery cart"></figure>
 
