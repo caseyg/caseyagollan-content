@@ -6,6 +6,9 @@ category:
 date: 2026-12-17T10:48:35-05:00
 _micropubType: h-entry
 updated: 2026-12-17T11:08:32-05:00
+syndication:
+  - https://bsky.app/profile/caseyagollan.com/post/3n4utdjqz57jw
+  - https://social.coop/@caseyg/117802516739755362
 ---
 Another meta post, continuing on from "I am intending to do a bit more posting". Just some word vomit...the sort of hand-wringing my brain is demanding before letting me have a couple of other thoughts:
 
