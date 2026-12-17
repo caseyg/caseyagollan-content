@@ -1,10 +1,11 @@
 ---
 title: How I am writing/why I am posting
-_micropubContentFormat: text
+_micropubContentFormat: markdown
 category:
   - meta
 date: 2026-12-17T10:48:35-05:00
 _micropubType: h-entry
+updated: 2026-12-17T11:08:32-05:00
 ---
 Another meta post, continuing on from "I am intending to do a bit more posting". Just some word vomit...the sort of hand-wringing my brain is demanding before letting me have a couple of other thoughts:
 
@@ -28,4 +29,4 @@ Another meta post, continuing on from "I am intending to do a bit more posting".
 
 ...to practice "criticism as an act of love" (Alexandra Lange). Instead of just eyerolling or shit-talking in private. 
 
-...to create a context for playing with software and words. A lot of pent up systems-thoughts looking for a sandbox. 
+...to create a context for playing with software and words. A lot of systems-thoughts looking for a sandbox.
