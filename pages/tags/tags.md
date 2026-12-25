@@ -5,6 +5,8 @@ hidden:
 
 # technology
 
+## calm-technology
+
 ## distributed-web
 
 ### indieweb
