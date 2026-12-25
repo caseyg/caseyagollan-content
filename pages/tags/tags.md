@@ -7,6 +7,8 @@ hidden:
 
 ## governance
 
+### cooperatives
+
 ## facilitation
 
 # open
