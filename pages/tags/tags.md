@@ -9,6 +9,8 @@ hidden:
 
 ## opensource
 
+## openstartup
+
 # g9x
 
 # changelog
@@ -38,8 +40,6 @@ hidden:
 # mission
 
 # nonprofit
-
-# openstartup
 
 # reading
 
