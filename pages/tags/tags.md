@@ -25,11 +25,11 @@ hidden:
 
 # g9x
 
-# changelog
-
 # ai
 
 # meta
+
+## changelog
 
 ## sandtable
 
