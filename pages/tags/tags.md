@@ -5,6 +5,8 @@ hidden:
 
 # organizing
 
+## governance
+
 # open
 
 ## opencompany
@@ -34,8 +36,6 @@ hidden:
 # decisionmaking
 
 # facilitation
-
-# governance
 
 # introduction
 
