@@ -27,6 +27,14 @@ https://indieweb.org
 
 ### nonprofit
 
+### open
+
+#### opencompany
+
+#### opensource
+
+#### openstartup
+
 ## facilitation
 
 ## decisionmaking
@@ -34,14 +42,6 @@ https://indieweb.org
 ## conflict
 
 ## mission
-
-# open
-
-## opencompany
-
-## opensource
-
-## openstartup
 
 # g9x
 
