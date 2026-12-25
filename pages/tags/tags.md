@@ -19,6 +19,10 @@ hidden:
 
 ## conflict
 
+## mission
+
+## nonprofit
+
 # open
 
 ## opencompany
@@ -42,10 +46,6 @@ hidden:
 # adhd
 
 # introduction
-
-# mission
-
-# nonprofit
 
 # reading
 
