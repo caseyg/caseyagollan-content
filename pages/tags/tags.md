@@ -15,6 +15,10 @@ hidden:
 
 ## facilitation
 
+## decisionmaking
+
+## conflict
+
 # open
 
 ## opencompany
@@ -36,10 +40,6 @@ hidden:
 ## sandtable
 
 # adhd
-
-# conflict
-
-# decisionmaking
 
 # introduction
 
