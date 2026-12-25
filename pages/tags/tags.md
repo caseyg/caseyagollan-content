@@ -13,6 +13,8 @@ https://indieweb.org
 
 ### atmosphere
 
+## ai
+
 # organizing
 
 ## governance
@@ -42,8 +44,6 @@ https://indieweb.org
 ## openstartup
 
 # g9x
-
-# ai
 
 # meta
 
