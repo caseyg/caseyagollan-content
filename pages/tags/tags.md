@@ -9,6 +9,8 @@ hidden:
 
 ### cooperatives
 
+### cooperative
+
 ## facilitation
 
 # open
@@ -34,8 +36,6 @@ hidden:
 # adhd
 
 # conflict
-
-# cooperative
 
 # decisionmaking
 
