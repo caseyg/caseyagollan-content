@@ -5,6 +5,14 @@ hidden:
 
 # technology
 
+## distributed-web
+
+### indieweb
+
+https://indieweb.org
+
+### atmosphere
+
 # organizing
 
 ## governance
@@ -62,11 +70,3 @@ hidden:
 # vision
 
 # wontfix
-
-# distributed-web
-
-## indieweb
-
-https://indieweb.org
-
-## atmosphere
