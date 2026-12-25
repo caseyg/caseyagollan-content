@@ -17,6 +17,8 @@ https://indieweb.org
 
 ## ai
 
+not a real term but a timely umbrella
+
 # organizing
 
 ## governance
