@@ -1,3 +1,8 @@
+---
+hidden:
+  - wontfix
+---
+
 # open
 
 # g9x
