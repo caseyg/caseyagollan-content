@@ -5,6 +5,10 @@ hidden:
 
 # open
 
+## opencompany
+
+## opensource
+
 # g9x
 
 # changelog
@@ -34,10 +38,6 @@ hidden:
 # mission
 
 # nonprofit
-
-# opencompany
-
-# opensource
 
 # openstartup
 
