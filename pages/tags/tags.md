@@ -3,6 +3,8 @@ hidden:
   - wontfix
 ---
 
+# technology
+
 # organizing
 
 ## governance
