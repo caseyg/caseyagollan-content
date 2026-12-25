@@ -17,6 +17,8 @@ https://indieweb.org
 
 ### atmosphere
 
+most commonly known as "bluesky" but actually a whole interesting protocol and scene of experimentation in its own right!
+
 ## ai
 
 not a real term but a timely umbrella
