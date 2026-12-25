@@ -38,7 +38,7 @@
 
 # research
 
-# researchops
+## researchops
 
 # strategy
 
