@@ -51,11 +51,19 @@ not a real term but a timely umbrella
 
 ## mission
 
+## vision
+
+## strategy
+
+## values
+
 # g9x
 
 # meta
 
 ## introduction
+
+## adhd
 
 ## changelog
 
@@ -63,18 +71,10 @@ not a real term but a timely umbrella
 
 ## sandtable
 
-# adhd
-
 # reading
 
 # research
 
 ## researchops
-
-# strategy
-
-# values
-
-# vision
 
 # wontfix
