@@ -1,7 +1,5 @@
 # g9x
 
-# indieweb
-
 # changelog
 
 # readinggroup
@@ -49,5 +47,7 @@
 # wontfix
 
 # distributed-web
+
+## indieweb
 
 ## atmosphere
