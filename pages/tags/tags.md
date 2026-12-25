@@ -55,6 +55,8 @@ not a real term but a timely umbrella
 
 # meta
 
+## introduction
+
 ## changelog
 
 ## otso
@@ -62,8 +64,6 @@ not a real term but a timely umbrella
 ## sandtable
 
 # adhd
-
-# introduction
 
 # reading
 
