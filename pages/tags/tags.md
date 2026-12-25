@@ -9,6 +9,8 @@ hidden:
 
 ### cooperatives
 
+#### readinggroup
+
 ### cooperative
 
 ## facilitation
@@ -24,8 +26,6 @@ hidden:
 # g9x
 
 # changelog
-
-# readinggroup
 
 # ai
 
