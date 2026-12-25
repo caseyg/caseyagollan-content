@@ -1,6 +1,8 @@
 ---
 hidden:
   - wontfix
+renamed:
+  cooperative: cooperatives
 ---
 
 # technology
@@ -30,8 +32,6 @@ not a real term but a timely umbrella
 ### cooperatives
 
 #### readinggroup
-
-### cooperative
 
 ### nonprofit
 
