@@ -13,6 +13,8 @@ hidden:
 
 ### cooperative
 
+### nonprofit
+
 ## facilitation
 
 ## decisionmaking
@@ -20,8 +22,6 @@ hidden:
 ## conflict
 
 ## mission
-
-## nonprofit
 
 # open
 
