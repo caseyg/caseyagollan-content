@@ -9,6 +9,8 @@ hidden:
 
 ## distributed-web
 
+broader term for exciting things happening with decentralization of technology...towards data ownership, some agency, more autonomy, etc.
+
 ### indieweb
 
 https://indieweb.org
