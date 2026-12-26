@@ -9,6 +9,9 @@ post-status:
   - published
 date: 2026-12-26T10:11:58-05:00
 _micropubType: h-entry
+syndication:
+  - https://bsky.app/profile/caseyagollan.com/post/3n5lfidongfff
+  - https://social.coop/@caseyg/117853256160887652
 ---
 Today I opened my "[Daylight Computer](https://daylightcomputer.com/)" (DC1) tablet to test an Android app that I'm working on. And I got a big surprise. A whole new operating system. "Sol:OS". I'll write a bit about the OS soon.
 
