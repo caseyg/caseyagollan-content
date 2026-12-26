@@ -3,3 +3,8 @@
 - [introduction Hi, I'm Casey! 👋 I'm an artist, teacher, designer and web developer based…](/2018/02/23/99576838795997517/)
 - [How I am writing/why I am posting](/2026/12/17/how-i-am-writing-why-i-am-posting/)
 - [#changelog](/tags/changelog/)
+
+# ai
+
+- [Stupid question: As consensus builds around the rejection of "AI slop" aesthetic, is it o…](/2025/09/29/rejection-of-ai-slop-aesthetic/)
+- [Stealing fonts from AI labs](/2026/12/06/stealing-fonts-from-ai-labs/)
