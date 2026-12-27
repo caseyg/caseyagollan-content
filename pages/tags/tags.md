@@ -9,6 +9,12 @@ renamed:
 
 "Publish Elsewhere, Syndicate (to your) Own Site" an #indieweb [concept](https://indieweb.org/PESOS) a.k.a. posts or likes from other platforms which have later been archived here
 
+## twitter
+
+## mastodon
+
+## bluesky
+
 # technology
 
 ## calm-technology
@@ -86,9 +92,3 @@ Photos from my (beloved) Canon PowerShot G9X
 ## researchops
 
 # wontfix
-
-# twitter
-
-# mastodon
-
-# bluesky
