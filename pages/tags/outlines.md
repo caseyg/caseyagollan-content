@@ -8,3 +8,5 @@
 
 - [Stupid question: As consensus builds around the rejection of "AI slop" aesthetic, is it o…](/2025/09/29/rejection-of-ai-slop-aesthetic/)
 - [Stealing fonts from AI labs](/2026/12/06/stealing-fonts-from-ai-labs/)
+- [Favorite slop of 2026](draft:2C7FB239-6546-404A-B0E5-7EC6F19431E8)
+- [Poem town](draft:3ACD89A7-4FDA-405B-A561-0D73FAFD73BD)
