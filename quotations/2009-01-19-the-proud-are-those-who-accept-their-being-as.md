@@ -10,6 +10,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> The proud are those who accept their being as sufficient and justified. The proud man, in Whitman\&rsquo;s constantly repeated image, is he who will not remove his hat for any person, institution, or custom. Whitman himself used to wear his hat in the house.
+> The proud are those who accept their being as sufficient and justified. The proud man, in Whitman’s constantly repeated image, is he who will not remove his hat for any person, institution, or custom. Whitman himself used to wear his hat in the house.
 
 — Lewis Hyde - The Gift

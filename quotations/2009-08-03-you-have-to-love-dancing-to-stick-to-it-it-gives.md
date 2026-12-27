@@ -20,4 +20,4 @@ _micropubContentFormat: markdown
 
 [Merce Cunningham](http://en.wikipedia.org/wiki/Merce_Cunningham), choreographer
 
-A fixture of my Monday yoga class is that our teacher reads a quote. \&ldquo;This is how I feel about yoga,\&rdquo; she said in response to this week\&rsquo;s quote.\&ldquo; \&quot;This is how I feel about learning,\&rdquo; I thought. (See this [video](http://www.smith.edu/commencement/2008/) and [transcript of Smith College\&rsquo;s 2008 commencement speech by Margaret Edson](http://www.smith.edu/collegerelations/com2008.php))
+A fixture of my Monday yoga class is that our teacher reads a quote. “This is how I feel about yoga,” she said in response to this week’s quote.“ "This is how I feel about learning,” I thought. (See this [video](http://www.smith.edu/commencement/2008/) and [transcript of Smith College’s 2008 commencement speech by Margaret Edson](http://www.smith.edu/collegerelations/com2008.php))

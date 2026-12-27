@@ -11,7 +11,7 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> The purpose of tragedy is not to depress; it\&rsquo;s to purge, to rebel against our destiny.
+> The purpose of tragedy is not to depress; it’s to purge, to rebel against our destiny.
 
 —
 

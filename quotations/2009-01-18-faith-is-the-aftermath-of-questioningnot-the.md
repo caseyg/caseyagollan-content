@@ -10,6 +10,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> \&hellip;faith is the aftermath of questioning\&ndash;not the answers but the quitting of doubt.
+> …faith is the aftermath of questioning–not the answers but the quitting of doubt.
 
 — Lewis Hyde - The Gift

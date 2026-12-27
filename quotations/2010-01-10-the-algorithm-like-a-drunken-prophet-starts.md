@@ -26,4 +26,4 @@ _micropubContentFormat: markdown
 
 Fascinating piece in Wired about Demand Media, a company that is paying freelancers at most $20 for the creation of low-quality how-to content and running it lucratively against Google ads. By next year they will be producing one million pieces of content a year at a cost of $200 million, a fraction of what the NYT pays their journalists.
 
-The most interesting part is that they\&rsquo;re, in a way, legally gaming Google by determining what to write about algorithmically, based on what people are searching for, how high they can appear in search results, and how much the ads will generate over the lifetime of the article.
+The most interesting part is that they’re, in a way, legally gaming Google by determining what to write about algorithmically, based on what people are searching for, how high they can appear in search results, and how much the ads will generate over the lifetime of the article.

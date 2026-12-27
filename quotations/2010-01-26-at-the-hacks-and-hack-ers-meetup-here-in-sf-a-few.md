@@ -20,4 +20,4 @@ _micropubContentFormat: html
 
 <p>I’m wary of them because they can serve as an excuse: “Oh, yeah, we only post one new story every two months because… it’s <i>arti­sanal</i>.” Designed con­tent shouldn’t try to com­pete head-on with <a href="http://www.wired.com/magazine/2009/10/ff_demandmedia/">Demand Media</a> for page-views and place­ment in Google results, but it can’t ignore the real­ity of the web, either. It can’t be <a href="http://snarkmarket.com/2010/4890">all stock and no flow</a>.</p></blockquote><p>— <p>Robin Sloan - <a href="http://snarkmarket.com/2010/4996/comment-page-1#comment-8596">The future of designed content «  Snarkmarket</a></p>
 
-<p>As Robin notes, &#x26;ldquo;We’ve suddenly got a pretty bad-ass toolkit!&#x26;rdquo; It is <em>definitely</em> an exciting time to be consuming and creating things on the web.</p></p>
+<p>As Robin notes, “We’ve suddenly got a pretty bad-ass toolkit!” It is <em>definitely</em> an exciting time to be consuming and creating things on the web.</p></p>

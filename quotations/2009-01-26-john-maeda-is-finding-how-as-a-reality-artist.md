@@ -11,7 +11,7 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> \&ldquo;John Maeda is finding how as a \&quot;reality artist\&rdquo; he expresses himself with the actual experiences he finds around him \&hellip; as his medium.\&ldquo;
+> “John Maeda is finding how as a "reality artist” he expresses himself with the actual experiences he finds around him … as his medium.“
 
 —
 

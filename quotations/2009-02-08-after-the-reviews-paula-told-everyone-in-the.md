@@ -11,6 +11,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> After the reviews, Paula told everyone in the class: \&ldquo;Don\&rsquo;t ever give up\&rdquo; and: \&ldquo;Don\&rsquo;t call me\&rdquo;\&ndash;but of course, we thought she was joking and we all did anyway.
+> After the reviews, Paula told everyone in the class: “Don’t ever give up” and: “Don’t call me”–but of course, we thought she was joking and we all did anyway.
 
 — [Paula Scher: Raising the Bar - Grids - SPD.ORG - Grids](http://www.spd.org/2009/02/benitas-paula-scher-post.php)

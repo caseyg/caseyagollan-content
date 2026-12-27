@@ -12,6 +12,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> The vice-president is at the center of Costello\&rsquo;s novel the way a hole is in the center of a donut.
+> The vice-president is at the center of Costello’s novel the way a hole is in the center of a donut.
 
 — Peter Turchi, Maps of the Imagination: The Writer as Cartographer (58)

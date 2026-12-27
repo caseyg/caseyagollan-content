@@ -16,6 +16,6 @@ _micropubContentFormat: html
 
 <p>(via <a href="http://bunkercomplex.tumblr.com/">bunkercomplex</a>)</p>
 
-<p>So random that I stumbled across this quote, I honestly don&#x26;rsquo;t know how, but I recently talked to two people about this: marriage, and also how nice it is to be comfortable with being silent.</p>
+<p>So random that I stumbled across this quote, I honestly don’t know how, but I recently talked to two people about this: marriage, and also how nice it is to be comfortable with being silent.</p>
 
-<p>In fact, I don&#x26;rsquo;t want to do anything just to do it.</p></p>
+<p>In fact, I don’t want to do anything just to do it.</p></p>

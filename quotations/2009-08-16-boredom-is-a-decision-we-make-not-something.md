@@ -19,4 +19,4 @@ _micropubContentFormat: markdown
 
 [JOLLYBLOGGER](http://jollyblogger.typepad.com/jollyblogger/2009/08/i-refuse-to-be-bored.html) (via [dayofthedreamweavers](http://dayofthedreamweavers.com/))
 
-Interesting (and correct) response to [Maira Kalman\&rsquo;s Ben Franklin comic](/2009/08/02/sometimes-i-cant-resist-posting-two-images-in-a/).
+Interesting (and correct) response to [Maira Kalman’s Ben Franklin comic](/2009/08/02/sometimes-i-cant-resist-posting-two-images-in-a/).

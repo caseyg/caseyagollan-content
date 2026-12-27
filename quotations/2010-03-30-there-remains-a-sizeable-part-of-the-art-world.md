@@ -20,6 +20,6 @@ _micropubContentFormat: markdown
 
 Paul Graham — [The Unreasonable Apple](http://www.americansuburbx.com/2010/03/theory-paul-graham-unreasonable-apple.html)
 
-I have had a few good discussions about this recently. Photography \&ldquo;for and of itself\&rdquo; *is* one of the hardest things to get.
+I have had a few good discussions about this recently. Photography “for and of itself” *is* one of the hardest things to get.
 
 (via [jenbee](http://jenbee.tumblr.com/))

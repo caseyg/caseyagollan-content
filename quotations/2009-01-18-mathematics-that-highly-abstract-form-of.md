@@ -12,6 +12,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Mathematics, that highly abstract form of cognition, could not proceed if we did not replace the \&ldquo;real\&rdquo; objects of analysis with ciphers, just as the cash market could not operate if we could not convert apples and oranges into symbolic wealth and the symbols back into apples and oranges.
+> Mathematics, that highly abstract form of cognition, could not proceed if we did not replace the “real” objects of analysis with ciphers, just as the cash market could not operate if we could not convert apples and oranges into symbolic wealth and the symbols back into apples and oranges.
 
 — Lewis Hyde - The Gift

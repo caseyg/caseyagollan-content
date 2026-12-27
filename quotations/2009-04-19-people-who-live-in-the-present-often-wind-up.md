@@ -13,4 +13,4 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: html
 ---
-<blockquote><p>People who live in the present often wind up exploiting the present to an extent that it starts removing the possibility of having a future.</p></blockquote><p>— <a href="http://www.cioinsight.com/index2.php?option=content&#x26;amp;task=view&#x26;amp;id=881591&#x26;amp;pop=1&#x26;amp;hide_ads=1&#x26;amp;page=0&#x26;amp;hide_js=1">Alan Kay</a> (via <a href="http://clips.43folders.com/">43folders</a>)</p>
+<blockquote><p>People who live in the present often wind up exploiting the present to an extent that it starts removing the possibility of having a future.</p></blockquote><p>— <a href="http://www.cioinsight.com/index2.php?option=content&amp;task=view&amp;id=881591&amp;pop=1&amp;hide_ads=1&amp;page=0&amp;hide_js=1">Alan Kay</a> (via <a href="http://clips.43folders.com/">43folders</a>)</p>

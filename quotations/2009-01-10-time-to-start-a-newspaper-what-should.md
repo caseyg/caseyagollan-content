@@ -29,4 +29,4 @@ _micropubContentFormat: markdown
 >
 > Nice sentiment and right idea but I’m not sure it will cost you nothing if you have 6 people working for you.
 
-— [Seth\&rsquo;s Blog: Time to start a newspaper](http://sethgodin.typepad.com/seths_blog/2009/01/time-to-start-a.html)
+— [Seth’s Blog: Time to start a newspaper](http://sethgodin.typepad.com/seths_blog/2009/01/time-to-start-a.html)

@@ -19,4 +19,4 @@ _micropubContentFormat: markdown
 >
 > I want to go to this! I love Paula!
 
-— [PAULA SCHER: Now \&amp; Then - Speaker Series - SPD.ORG - Speaker Series](http://www.spd.org/speaker-series/2009/01/paula-scher-now-then.php)
+— [PAULA SCHER: Now & Then - Speaker Series - SPD.ORG - Speaker Series](http://www.spd.org/speaker-series/2009/01/paula-scher-now-then.php)

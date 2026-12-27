@@ -16,6 +16,6 @@ _micropubContentFormat: markdown
 
 —
 
-Lindsay Robertson - [The Do\&rsquo;s and Don'ts of Online Publicity](http://lindsayrobertson.tumblr.com/post/330892541/the-dos-and-donts-of-online-publicity-for-some)
+Lindsay Robertson - [The Do’s and Don'ts of Online Publicity](http://lindsayrobertson.tumblr.com/post/330892541/the-dos-and-donts-of-online-publicity-for-some)
 
 Lots of good advice here.

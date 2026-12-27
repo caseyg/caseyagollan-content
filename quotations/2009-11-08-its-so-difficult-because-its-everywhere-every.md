@@ -19,4 +19,4 @@ _micropubContentFormat: markdown
 >
 > But if it’s everywhere and all the time, and so easy to make, then what’s of value? which pictures matter? Is it the hard won photograph, knowing, controlled, previsualised? Yes. Or are those contrived, dry and belabored? Sometimes. Is it the offhand snapshot made on a whim. For sure. Or is that just a lucky observation, some random moment caught by chance? Maybe. Is it an intuitive expression of liquid intelligence? Exactly. Or the distillation of years of looking seeing thinking photography. Definitely.
 
-— [AMERICANSUBURB X: THEORY: \&ldquo;Paul Graham - Photography is Easy, Photography is Difficult (2009)\&rdquo;](http://www.americansuburbx.com/2009/07/theory-paul-graham-photography-is-easy.html)
+— [AMERICANSUBURB X: THEORY: “Paul Graham - Photography is Easy, Photography is Difficult (2009)”](http://www.americansuburbx.com/2009/07/theory-paul-graham-photography-is-easy.html)

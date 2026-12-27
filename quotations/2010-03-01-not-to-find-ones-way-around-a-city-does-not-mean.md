@@ -13,6 +13,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Not to find one\&rsquo;s way around a city does not mean much. But to lose one\&rsquo;s way in a city, as one loses one\&rsquo;s way in a forest, requires some schooling.
+> Not to find one’s way around a city does not mean much. But to lose one’s way in a city, as one loses one’s way in a forest, requires some schooling.
 
 — Walter Benjamin — *Berlin Childhood*

@@ -14,6 +14,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> We need to get used to the changing nature of the internet. It\&rsquo;s no longer about a bunch of static documents connected by links. Our profiles and statuses will update, we will friend and un-friend, and occasionally we will suffer loss.
+> We need to get used to the changing nature of the internet. It’s no longer about a bunch of static documents connected by links. Our profiles and statuses will update, we will friend and un-friend, and occasionally we will suffer loss.
 
 — [Leah Culver](http://blog.leahculver.com/2009/10/410-gone.html)

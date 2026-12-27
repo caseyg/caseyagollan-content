@@ -20,4 +20,4 @@ _micropubContentFormat: markdown
 
 Jessica Helfand - [Winterhouse World Tour \| The Settlement](http://winterhouseworldtour.com/?p=9467)
 
-[Winterhouse World Tour](http://winterhouseworldtour.com/) is the blog of designers Jessica Helfand and William Drenttel, and their kids Fiona and Malcom, updated regularly as they travel across the world for a year. It\&rsquo;s poetic, funny, has lots of photos, and is definitely worth following.
+[Winterhouse World Tour](http://winterhouseworldtour.com/) is the blog of designers Jessica Helfand and William Drenttel, and their kids Fiona and Malcom, updated regularly as they travel across the world for a year. It’s poetic, funny, has lots of photos, and is definitely worth following.

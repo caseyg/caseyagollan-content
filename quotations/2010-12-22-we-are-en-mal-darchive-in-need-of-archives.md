@@ -19,6 +19,6 @@ _micropubContentFormat: markdown
 
 —
 
-Jacques Derrida, *Archive Fever*. From Matthew Ogle\&rsquo;s excellent [love letter to the post real-time web](http://mattogle.com/archivefever/):
+Jacques Derrida, *Archive Fever*. From Matthew Ogle’s excellent [love letter to the post real-time web](http://mattogle.com/archivefever/):
 
-> I feel a growing sense — both from a technology and a UX standpoint — that displaying a reverse-chronological list of “stuff happening now” is not enough\&hellip;letting us discover and interact with both the near-present and the deeper corners of our own personal archives need not be something relegated to the margins of the early-adopter web. It’s time to integrate archive mentality directly into existing products and services, and in some cases create entire new ones.
+> I feel a growing sense — both from a technology and a UX standpoint — that displaying a reverse-chronological list of “stuff happening now” is not enough…letting us discover and interact with both the near-present and the deeper corners of our own personal archives need not be something relegated to the margins of the early-adopter web. It’s time to integrate archive mentality directly into existing products and services, and in some cases create entire new ones.

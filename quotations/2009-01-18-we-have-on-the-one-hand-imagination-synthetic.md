@@ -10,6 +10,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> We have, on the one hand, imagination, synthetic thought, gift exchange, use value, and gift-increase, all of which are linked by a common element of eros, or relationship, bonding, \&ldquo;shaping into one.\&rdquo; And we have, on the other hand, analytic or dialectical thought, self-reflection, logic, market exchange, exchange value, and interest on loans, all of which share a touch of logos, of differentiating into parts.
+> We have, on the one hand, imagination, synthetic thought, gift exchange, use value, and gift-increase, all of which are linked by a common element of eros, or relationship, bonding, “shaping into one.” And we have, on the other hand, analytic or dialectical thought, self-reflection, logic, market exchange, exchange value, and interest on loans, all of which share a touch of logos, of differentiating into parts.
 
 — Lewis Hyde - The Gift

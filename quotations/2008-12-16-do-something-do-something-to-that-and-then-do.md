@@ -13,6 +13,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Do something, do something to that, and then do something to that. (Pretty soon, you\&rsquo;ve got something.)
+> Do something, do something to that, and then do something to that. (Pretty soon, you’ve got something.)
 
 — Jasper Johns

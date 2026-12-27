@@ -22,10 +22,10 @@ _micropubContentFormat: markdown
 
 Tom Coates ([plasticbag.org: Should we encourage self-promotion and lies?](http://www.plasticbag.org/archives/2010/01/should_we_encourage_s/))
 
-Generally good advice and the best answer so far to Clay Shirky\&rsquo;s sensationally titled [*Rant About Women*](http://www.shirky.com/weblog/2010/01/a-rant-about-women/).
+Generally good advice and the best answer so far to Clay Shirky’s sensationally titled [*Rant About Women*](http://www.shirky.com/weblog/2010/01/a-rant-about-women/).
 
 [A commenter](http://www.plasticbag.org/archives/2010/01/should_we_encourage_s/#comment-364183) points out:
 
-> I think what Clay\&rsquo;s getting at is simply: willingness to take calculated risks. His example of saying, \&ldquo;my drafting\&rsquo;s fine\&rdquo; in order to ensure a place in a class is a good example. It\&rsquo;s an obnoxiously macho thing to take badly calculated risks (e.g the financial crisis was not in any significant way caused by women, I bet), but it\&rsquo;s often a productive means to an end.
+> I think what Clay’s getting at is simply: willingness to take calculated risks. His example of saying, “my drafting’s fine” in order to ensure a place in a class is a good example. It’s an obnoxiously macho thing to take badly calculated risks (e.g the financial crisis was not in any significant way caused by women, I bet), but it’s often a productive means to an end.
 
 (via @[caterina](http://twitter.com/Caterina/status/7840582614))

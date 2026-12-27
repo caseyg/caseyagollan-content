@@ -15,4 +15,4 @@ _micropubContentFormat: markdown
 >
 > Put a sign on your office door, or send a memo to the team. It should say either, “Everything we do needs to make our product less annoying” or “Everything we do should be idiosyncratic and engage people and invite them to fall in love with us. That’s not easy, which is why it’s worth it.” Can’t have both. Must do one.
 
-— [Seth\&rsquo;s Blog: Love (and annoying)](http://sethgodin.typepad.com/seths_blog/2009/01/love-and-annoyi.html)
+— [Seth’s Blog: Love (and annoying)](http://sethgodin.typepad.com/seths_blog/2009/01/love-and-annoyi.html)

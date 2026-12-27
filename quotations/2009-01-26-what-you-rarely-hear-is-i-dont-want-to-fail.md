@@ -20,4 +20,4 @@ _micropubContentFormat: markdown
 >
 > It’s not stupid to have a stated goal of starting several ventures that will fail, or asking three stupid questions a week, or posting a blog post that the world disagrees with. If you don’t have goals like this, how exactly are you going to luck into being remarkable?
 
-— [Seth\&rsquo;s Blog: The goals you never hear about](http://sethgodin.typepad.com/seths_blog/2009/01/the-goals-you-never-hear-about.html)
+— [Seth’s Blog: The goals you never hear about](http://sethgodin.typepad.com/seths_blog/2009/01/the-goals-you-never-hear-about.html)

@@ -18,4 +18,4 @@ _micropubContentFormat: markdown
 >
 > You won’t ever reach 100%, nor should you try. I call that final ten percent “elusive” for a reason — quality and utility will inevitably yield diminishing returns at some point. (See #2 on Eight Things.) But it is in your best interest to push through the final one, two or even nine percent after you’ve hit 90. The ability to recognize when you’ve hit 90 percent — and knowing when to stop thereafter — is a skill that I’m certain takes a career to develop.
 
-— [Design\&rsquo;s elusive \&ldquo;final ten percent\&rdquo; \~ Authentic Boredom](http://cameronmoll.com/archives/2009/01/final_ten_percent/)
+— [Design’s elusive “final ten percent” \~ Authentic Boredom](http://cameronmoll.com/archives/2009/01/final_ten_percent/)

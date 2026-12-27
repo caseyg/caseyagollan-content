@@ -11,10 +11,10 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Doing something can be the next step after figuring out how to do something. It\&rsquo;s up to you.
+> Doing something can be the next step after figuring out how to do something. It’s up to you.
 
 —
 
-[Twitter / johnmaeda: is thinking how doing some \&hellip;](http://twitter.com/johnmaeda/statuses/1105990298)
+[Twitter / johnmaeda: is thinking how doing some …](http://twitter.com/johnmaeda/statuses/1105990298)
 
 I wrote almost the exact same sentence today.

@@ -13,6 +13,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Of the 383 works on the 4th \&amp; 5th floors of MoMA\&rsquo;s permanent collection, only 19 are by women (4%)
+> Of the 383 works on the 4th & 5th floors of MoMA’s permanent collection, only 19 are by women (4%)
 
 — [ICP Triennial Tips the Scales \| ArtInfo.com](http://www.artinfo.com/news/story/32092/icp-triennial-shatters-glass-ceiling/) (via [Jen](http://twitter.com/xoxoxojen/status/2800516061))

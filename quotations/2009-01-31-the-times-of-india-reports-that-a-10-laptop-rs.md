@@ -14,4 +14,4 @@ _micropubContentFormat: markdown
 >
 > The $10 laptop project, first reported in TOI three years ago, has come as an answer to the $100 laptop of MIT’s Nicholas Negroponte that he was trying to hardsell to India.
 
-— [India\&rsquo;s $10 Laptop - Core77](http://www.core77.com/blog/technology/indias_10_laptop__12502.asp)
+— [India’s $10 Laptop - Core77](http://www.core77.com/blog/technology/indias_10_laptop__12502.asp)

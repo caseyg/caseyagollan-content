@@ -22,4 +22,4 @@ _micropubContentFormat: markdown
 
 (via [dailymeh](http://dailymeh.tumblr.com/))
 
-Stephen Shore is a photography professor at Bard, and my friend who has him says he\&rsquo;s great.
+Stephen Shore is a photography professor at Bard, and my friend who has him says he’s great.

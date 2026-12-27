@@ -16,6 +16,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Challenge the problem. Fear should not enter the room. You\&rsquo;re holding yourself back at the risk of making mistakes.
+> Challenge the problem. Fear should not enter the room. You’re holding yourself back at the risk of making mistakes.
 
 — More advice from teachers.

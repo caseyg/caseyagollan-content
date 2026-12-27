@@ -29,4 +29,4 @@ _micropubContentFormat: markdown
 >
 > Interact first, sell second.
 
-— [Seth\&rsquo;s Blog: The panhandler\&rsquo;s secret](http://sethgodin.typepad.com/seths_blog/2009/02/the-panhandlers-secret.html)
+— [Seth’s Blog: The panhandler’s secret](http://sethgodin.typepad.com/seths_blog/2009/02/the-panhandlers-secret.html)

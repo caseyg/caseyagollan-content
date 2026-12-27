@@ -18,4 +18,4 @@ _micropubContentFormat: markdown
 >
 > He thinks that physical newspapers will stick around as well. “The best analogy I can think of is — have you ever heard of the Titanic Fallacy?” he asked. We hadn’t. “What was the critical flaw to the Titanic?” We tried to answer: Poor construction? Not enough life boats? Crashing into stuff? “A captain trying to set a world speed record through an iceberg field?” he said, shaking his head. “Even if the Titanic came in safely to New York Harbor, it was still doomed,” he said. “Twelve years earlier, two brothers invented the airplane.”
 
-— [Times Publisher Compares Print Media to the Titanic \&ndash; Daily Intel](http://nymag.com/daily/intel/2009/10/times_publisher_arthur_sulzber.html)
+— [Times Publisher Compares Print Media to the Titanic – Daily Intel](http://nymag.com/daily/intel/2009/10/times_publisher_arthur_sulzber.html)

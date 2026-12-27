@@ -22,4 +22,4 @@ _micropubContentFormat: markdown
 >
 > 2\. If you are “not creative,” if you are the sort of person that gets uncomfortable being creative or has been persuaded you’re not capable, don’t worry about it. Just stretch the sweatshirt in your spare time, watch the creative things other people have done, keep up with the state of the art. Then, when you do your “not creative” thing, most people will think it’s pretty creative indeed.
 
-— [Seth\&rsquo;s Blog: Creativity and stretching the sweatshirt](http://sethgodin.typepad.com/seths_blog/2009/01/creativity-and-stretching-the-sweatshirt.html)
+— [Seth’s Blog: Creativity and stretching the sweatshirt](http://sethgodin.typepad.com/seths_blog/2009/01/creativity-and-stretching-the-sweatshirt.html)

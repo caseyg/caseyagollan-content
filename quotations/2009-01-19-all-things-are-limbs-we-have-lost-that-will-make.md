@@ -10,6 +10,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> \&hellip;all things are limbs we have lost that will make us whole if only we can recall them.
+> …all things are limbs we have lost that will make us whole if only we can recall them.
 
 — Lewis Hyde - The Gift

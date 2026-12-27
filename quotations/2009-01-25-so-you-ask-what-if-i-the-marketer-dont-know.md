@@ -21,4 +21,4 @@ _micropubContentFormat: markdown
 >
 > It was a letter apologizing to the town for how lousy the restaurant had been since it opened three months ago and how hard they were working to fix it and how much they appreciated everyone’s feedback. It had a real name at the bottom, a phone number and a $10 gift certificate attached. Wow.
 
-— [Seth\&rsquo;s Blog: Anatomy of a campaign](http://sethgodin.typepad.com/seths_blog/2009/01/anatomy-of-a-ca.html)
+— [Seth’s Blog: Anatomy of a campaign](http://sethgodin.typepad.com/seths_blog/2009/01/anatomy-of-a-ca.html)

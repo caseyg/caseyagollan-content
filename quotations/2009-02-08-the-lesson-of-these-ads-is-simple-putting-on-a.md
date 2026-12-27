@@ -18,4 +18,4 @@ _micropubContentFormat: markdown
 >
 > Marketing is telling a story that sticks, that spreads and that changes the way people act. The story you tell is far more important than the way you tell it. Don’t worry so much about being cool, and worry a lot more about resonating your story with my worldview. If you don’t have a story, then a great show isn’t going to help much.
 
-— [Seth\&rsquo;s Blog: The difference between a show and a story](http://sethgodin.typepad.com/seths_blog/2009/02/the-difference-between-a-show-and-a-story.html)
+— [Seth’s Blog: The difference between a show and a story](http://sethgodin.typepad.com/seths_blog/2009/02/the-difference-between-a-show-and-a-story.html)

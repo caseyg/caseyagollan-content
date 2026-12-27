@@ -20,6 +20,6 @@ _micropubContentFormat: markdown
 
 Albert Camus
 
-Almost positive that I\&rsquo;ve posted this before but it\&rsquo;s beautiful.
+Almost positive that I’ve posted this before but it’s beautiful.
 
 (via [dayofthedreamweavers](http://dayofthedreamweavers.com/))

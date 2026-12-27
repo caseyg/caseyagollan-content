@@ -16,6 +16,6 @@ _micropubContentFormat: markdown
 
 —
 
-This was the gist of something I read somewhere on the internet today and accidentally closed without saving. It was talking about businesses using social networks to talk to their customers. It\&rsquo;s true.
+This was the gist of something I read somewhere on the internet today and accidentally closed without saving. It was talking about businesses using social networks to talk to their customers. It’s true.
 
 *\* if used properly*

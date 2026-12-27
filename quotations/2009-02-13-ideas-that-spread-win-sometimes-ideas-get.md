@@ -25,4 +25,4 @@ _micropubContentFormat: markdown
 >
 > Your organization (and your career) either embraces change and turmoil and sudden shifts in the rules or you fear it. In times of rapid change (that would be now), embracing the algorithm of the evolution of ideas and systems is a significant competitive advantage.
 
-— [Seth\&rsquo;s Blog: The power of an algorithm](http://sethgodin.typepad.com/seths_blog/2009/02/the-power-of-an-algorithm.html)
+— [Seth’s Blog: The power of an algorithm](http://sethgodin.typepad.com/seths_blog/2009/02/the-power-of-an-algorithm.html)

@@ -15,6 +15,6 @@ _micropubContentFormat: markdown
 
 —
 
-[Daily Meh: \&ldquo;†I\&rsquo;m serious.†\&rdquo;](http://dailymeh.tumblr.com/post/75736357)
+[Daily Meh: “†I’m serious.†”](http://dailymeh.tumblr.com/post/75736357)
 
 Brilliant.

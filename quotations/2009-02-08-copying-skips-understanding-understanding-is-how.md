@@ -18,4 +18,4 @@ _micropubContentFormat: markdown
 >
 > Copiers don’t understand where to take it next because they don’t understand the original intention. They don’t know the original moves so they don’t understand the next move.
 
-— [Why you shouldn\&rsquo;t copy us or anyone else - (37signals)](http://www.37signals.com/svn/posts/1561-why-you-shouldnt-copy-us-or-anyone-else)
+— [Why you shouldn’t copy us or anyone else - (37signals)](http://www.37signals.com/svn/posts/1561-why-you-shouldnt-copy-us-or-anyone-else)

@@ -12,6 +12,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> “Marley \&amp; Me,” from 20th Century Fox, with Jennifer Aniston and Owen Wilson, was the weekend’s top film, with about $24 million in domestic ticket sales and $106.5 million since it opened on Christmas.
+> “Marley & Me,” from 20th Century Fox, with Jennifer Aniston and Owen Wilson, was the weekend’s top film, with about $24 million in domestic ticket sales and $106.5 million since it opened on Christmas.
 
 — [‘Marley and Me’ Is Top Film, With ‘Bedtime Stories’ Right Behind - NYTimes.com](http://www.nytimes.com/2009/01/05/movies/05box.html)

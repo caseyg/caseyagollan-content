@@ -16,4 +16,4 @@ _micropubContentFormat: markdown
 >
 > No boundaries: When there’s nothing but open space, do you run? Or shrink?
 
-— [Seth\&rsquo;s Blog: Boundaries](http://sethgodin.typepad.com/seths_blog/2009/01/boundaries.html)
+— [Seth’s Blog: Boundaries](http://sethgodin.typepad.com/seths_blog/2009/01/boundaries.html)

@@ -10,6 +10,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> In accepting the decay of the body, the impermanence of identity, and the permeability of self, Whitman finds his voice. His tongue comes to life in the grave and begins its song. Or perhaps we should not say \&ldquo;grave,\&rdquo; but \&ldquo;threshold,\&rdquo; for at the moment of change we cannot well distinguish between birth and death.
+> In accepting the decay of the body, the impermanence of identity, and the permeability of self, Whitman finds his voice. His tongue comes to life in the grave and begins its song. Or perhaps we should not say “grave,” but “threshold,” for at the moment of change we cannot well distinguish between birth and death.
 
 — Lewis Hyde - The Gift

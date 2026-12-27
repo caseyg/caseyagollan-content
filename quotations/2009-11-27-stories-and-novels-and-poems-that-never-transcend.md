@@ -13,6 +13,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Stories and novels and poems that never transcend the writer\&rsquo;s self-interest might be beautifully executed, but they are executed nevertheless—not even well-built roads to nowhere but completely circular driveways.
+> Stories and novels and poems that never transcend the writer’s self-interest might be beautifully executed, but they are executed nevertheless—not even well-built roads to nowhere but completely circular driveways.
 
 — Peter Turchi — Maps of the Imagination, p. 133

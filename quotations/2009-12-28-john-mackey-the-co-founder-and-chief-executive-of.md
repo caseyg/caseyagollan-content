@@ -18,4 +18,4 @@ _micropubContentFormat: markdown
 
 [John Mackey and Whole Foods by Nick Paumgarten : The New Yorker](http://www.newyorker.com/reporting/2010/01/04/100104fa_fact_paumgarten?currentPage=all)
 
-Fascinating profile of Whole Foods\&rsquo; controversial CEO.
+Fascinating profile of Whole Foods’ controversial CEO.

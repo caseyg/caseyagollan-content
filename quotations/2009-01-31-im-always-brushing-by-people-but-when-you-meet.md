@@ -12,6 +12,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> I\&rsquo;m always brushing by people but when you meet someone kindred, it\&rsquo;s like you\&rsquo;re both wearing velcro suits.
+> I’m always brushing by people but when you meet someone kindred, it’s like you’re both wearing velcro suits.
 
 — Matt Moseman

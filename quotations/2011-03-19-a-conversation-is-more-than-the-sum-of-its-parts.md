@@ -14,6 +14,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> A conversation is more than the sum of its parts. It has an arc; it generates its own context\&hellip;Sometimes a pronoun can be locked into place for years. This type of compressed, contextual richness is part of what we value about longstanding relationships.
+> A conversation is more than the sum of its parts. It has an arc; it generates its own context…Sometimes a pronoun can be locked into place for years. This type of compressed, contextual richness is part of what we value about longstanding relationships.
 
 — Brian Christian, [The Most Human Human](http://www.theparisreview.org/blog/2011/03/14/brian-christian-on-the-most-human-human/)

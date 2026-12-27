@@ -11,6 +11,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Chilean poet Pablo Neruda took the beginnings of his art to lie not with spirits or with the past, but with something human, current, and almost anonymous. His gifts sprang, he felt, from brotherhood, from \&ldquo;the people,\&rdquo; and he quite consciously offered his art in recognition of the debt: \&ldquo;I have attempted to give something resiny, earthlike, and fragrant in exchange for human brotherhood.\&rdquo;
+> Chilean poet Pablo Neruda took the beginnings of his art to lie not with spirits or with the past, but with something human, current, and almost anonymous. His gifts sprang, he felt, from brotherhood, from “the people,” and he quite consciously offered his art in recognition of the debt: “I have attempted to give something resiny, earthlike, and fragrant in exchange for human brotherhood.”
 
 — Lewis Hyde - The Gift

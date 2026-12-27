@@ -11,6 +11,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Nominative determinism is a term created and popularised in the magazine New Scientist. It refers to amusing instances where people\&rsquo;s names suggest key attributes of their jobs, professions, or lives, with the implication that their names have influenced their lives.
+> Nominative determinism is a term created and popularised in the magazine New Scientist. It refers to amusing instances where people’s names suggest key attributes of their jobs, professions, or lives, with the implication that their names have influenced their lives.
 
 — [Nominative determinism - Wikipedia, the free encyclopedia](http://en.wikipedia.org/wiki/Nominative_determinism)

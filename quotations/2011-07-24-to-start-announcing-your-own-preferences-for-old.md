@@ -15,4 +15,4 @@ _micropubContentFormat: markdown
 >
 > That’s all these critics are saying. Their house is burning and they’re saying, “Don’t you have any sense of values, simply telling people about fire when you should be thinking about the serious content, the noble works of the mind?
 
-— Marshall McLuhan, via [Jay Rosen](http://jayrosen.tumblr.com/post/8024048828) who writes, \&ldquo;This is my all-time number one favorite quote from Marshall McLuhan\&hellip;from an interview in which he was asked about some of the high brow critics who had taken shots at him for (in their view) celebrating new media when so few people were encountering the deep values of literature by reading serious books.\&rdquo;
+— Marshall McLuhan, via [Jay Rosen](http://jayrosen.tumblr.com/post/8024048828) who writes, “This is my all-time number one favorite quote from Marshall McLuhan…from an interview in which he was asked about some of the high brow critics who had taken shots at him for (in their view) celebrating new media when so few people were encountering the deep values of literature by reading serious books.”

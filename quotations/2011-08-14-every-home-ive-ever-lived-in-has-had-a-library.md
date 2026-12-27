@@ -10,6 +10,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Every home I\&rsquo;ve ever lived in has had a Library. When I lived in one room, I put my bed in the Library.
+> Every home I’ve ever lived in has had a Library. When I lived in one room, I put my bed in the Library.
 
 — [Roger Ebert](https://twitter.com/#!/ebertchicago/status/21181806020)

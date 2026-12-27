@@ -12,7 +12,7 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: html
 ---
-<blockquote><p>I think my advice would probably not change very much; it is to look and look and look, and then to look again, because nothing replaces looking … I am not being in Duchamp’s words ‘only retinal,’ I don’t mean that. I mean to be with art—I always thought that was a wonderful phrase of Gilbert &amp;amp; George’s, ‘to be with art is all we ask.’</p></blockquote><p>— <p>Anne  d’Harnoncourt responding to the question of what advice she would give to a young curator in an interview with Hans Ulrich Obrist, from his book <i>A Brief History of Curating</i>.</p>
+<blockquote><p>I think my advice would probably not change very much; it is to look and look and look, and then to look again, because nothing replaces looking … I am not being in Duchamp’s words ‘only retinal,’ I don’t mean that. I mean to be with art—I always thought that was a wonderful phrase of Gilbert &amp; George’s, ‘to be with art is all we ask.’</p></blockquote><p>— <p>Anne  d’Harnoncourt responding to the question of what advice she would give to a young curator in an interview with Hans Ulrich Obrist, from his book <i>A Brief History of Curating</i>.</p>
 
 <p>via <a href="http://jennyeagleton.tumblr.com/post/313915971/i-think-my-advice-would-probably-not-change-very?ref=nf">Jenny Eagleton</a>, who writes:</p>
 

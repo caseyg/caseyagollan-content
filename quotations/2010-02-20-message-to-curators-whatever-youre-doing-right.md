@@ -14,4 +14,4 @@ _micropubContentFormat: html
 <blockquote><p>Message to curators: Whatever you’re doing right now, do something else next.</p></blockquote><p>— <p>Roberta Smith — <a href="http://www.nytimes.com/2010/02/14/arts/design/14curators.html?ref=design."><em>Post-Minimal to the Max</em>, The New York Times</a><br/>
 <small>(via <a href="http://jennyeagleton.tumblr.com/" class="tumblr_blog">jennyeagleton</a>)</small></p>
 
-<p>I get what she&#x26;rsquo;s saying but I&#x26;rsquo;m obsessed with post-minimal, so I&#x26;rsquo;ve been really happy with all these shows.</p></p>
+<p>I get what she’s saying but I’m obsessed with post-minimal, so I’ve been really happy with all these shows.</p></p>

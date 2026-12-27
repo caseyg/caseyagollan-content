@@ -17,4 +17,4 @@ _micropubContentFormat: markdown
 > Positive return
 > The whole thing
 
-— [Seth\&rsquo;s Blog: Return on Design](http://sethgodin.typepad.com/seths_blog/2009/03/return-on-design.html)
+— [Seth’s Blog: Return on Design](http://sethgodin.typepad.com/seths_blog/2009/03/return-on-design.html)

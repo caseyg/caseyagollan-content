@@ -26,6 +26,6 @@ _micropubContentFormat: markdown
 
 [Why I Adore The Night](http://www.guardian.co.uk/lifeandstyle/2009/oct/31/jeanette-winterson-night-guide) by Jeanette Winterson
 
-I read this earlier in the week and I can\&rsquo;t stop thinking about it! I\&rsquo;ve been imitating—in an English accent—her bit about eating dark turnips and \&ldquo;feeling a lover\&rsquo;s velvety skin in the darkness\&rdquo; all week\&hellip;half-jokingly, half-longingly. Oh jeez.
+I read this earlier in the week and I can’t stop thinking about it! I’ve been imitating—in an English accent—her bit about eating dark turnips and “feeling a lover’s velvety skin in the darkness” all week…half-jokingly, half-longingly. Oh jeez.
 
 (via [youngna](http://youngna.tumblr.com/post/285151422/why-i-adore-the-night))

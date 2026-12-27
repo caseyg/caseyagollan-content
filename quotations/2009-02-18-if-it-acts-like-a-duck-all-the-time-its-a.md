@@ -15,4 +15,4 @@ _micropubContentFormat: markdown
 >
 > Authenticity, for me, is doing what you promise, not “being who you are”.
 
-— [Seth\&rsquo;s Blog: Authenticity](http://sethgodin.typepad.com/seths_blog/2009/02/authenticity.html)
+— [Seth’s Blog: Authenticity](http://sethgodin.typepad.com/seths_blog/2009/02/authenticity.html)

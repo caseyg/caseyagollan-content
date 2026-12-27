@@ -9,7 +9,7 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Whether or not we happen to agree with this proposition ourselves, we should consider it likely that over the next few years we\&rsquo;ll see computing appear in a very great number of places (and kinds of places) previously inaccessible to it.
+> Whether or not we happen to agree with this proposition ourselves, we should consider it likely that over the next few years we’ll see computing appear in a very great number of places (and kinds of places) previously inaccessible to it.
 
 —
 

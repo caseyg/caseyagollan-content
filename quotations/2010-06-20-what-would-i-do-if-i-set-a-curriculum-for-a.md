@@ -14,7 +14,7 @@ _micropubContentFormat: html
 ---
 <blockquote><p>What would I do if I set a curriculum for a school?</p>
 
-<p>God, how exciting that could be! But you can’t do it today. You’d be crazy to work in a school today. You don’t get to do what you want. You don’t get to pick your books, your curriculum. You get to teach one narrow specialization. Who would ever want to do that?</p></blockquote><p>— <p><a href="http://www.wired.com/wired/archive/4.02/jobs.html?pg=4&#x26;amp;topic=">Steve Jobs</a> (via <a href="http://37signals.com/svn/posts/2381-most-of-the-stuff-they-study-in-school-is">37signals</a>)</p>
+<p>God, how exciting that could be! But you can’t do it today. You’d be crazy to work in a school today. You don’t get to do what you want. You don’t get to pick your books, your curriculum. You get to teach one narrow specialization. Who would ever want to do that?</p></blockquote><p>— <p><a href="http://www.wired.com/wired/archive/4.02/jobs.html?pg=4&amp;topic=">Steve Jobs</a> (via <a href="http://37signals.com/svn/posts/2381-most-of-the-stuff-they-study-in-school-is">37signals</a>)</p>
 
 <p>See also, Steve Jobs on creativity:</p>
 

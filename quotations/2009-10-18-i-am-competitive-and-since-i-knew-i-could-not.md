@@ -22,4 +22,4 @@ _micropubContentFormat: markdown
 
 Daniel Eatock
 
-(via [The Designer\&rsquo;s Review of Books](http://www.designersreviewofbooks.com/2009/09/daniel-eatock-imprint/))
+(via [The Designer’s Review of Books](http://www.designersreviewofbooks.com/2009/09/daniel-eatock-imprint/))

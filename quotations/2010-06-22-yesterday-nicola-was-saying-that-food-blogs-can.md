@@ -18,4 +18,4 @@ _micropubContentFormat: markdown
 
 Rachel Laudan, author of the forthcoming book *A World History of Food*
 
-Nicola Twiley, whose food-blog [Edible Geography](http://www.ediblegeography.com) is *not* girly, and is one of my daily reads, has posted the transcript of a talk by Rachel Laudan about \&ldquo;the intersection of [food, class, and economics in contemporary Mexico](http://www.ediblegeography.com/fueling-mexico-city-a-grain-revolution/).\&rdquo; Fascinating stuff!
+Nicola Twiley, whose food-blog [Edible Geography](http://www.ediblegeography.com) is *not* girly, and is one of my daily reads, has posted the transcript of a talk by Rachel Laudan about “the intersection of [food, class, and economics in contemporary Mexico](http://www.ediblegeography.com/fueling-mexico-city-a-grain-revolution/).” Fascinating stuff!

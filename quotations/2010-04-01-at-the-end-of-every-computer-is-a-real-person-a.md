@@ -19,4 +19,4 @@ _micropubContentFormat: markdown
 
 Derek Sivers — [A real person, a lot like you](http://sivers.org/real)
 
-Freakishly easy to forget. This essay is like an internet-oriented version of [DFW\&rsquo;s Kenyon commencement speech](/2009/04/27/twenty-years-after-my-own-graduation-i-have-come/).
+Freakishly easy to forget. This essay is like an internet-oriented version of [DFW’s Kenyon commencement speech](/2009/04/27/twenty-years-after-my-own-graduation-i-have-come/).

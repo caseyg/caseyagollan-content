@@ -25,12 +25,12 @@ _micropubContentFormat: html
 
 <p>Love this description of what is essentially the archaic version of a tumblelog, mostly because it makes me feel dignified*.</p>
 
-<p>I&#x26;rsquo;ve read way too many crappy articles trying to convince everyone that their brains are being turned to slush by the act of <em>reblogging</em>. My view is that it&#x26;rsquo;s simply the best way to <a href="http://tomorrowmuseum.com/2009/12/20/how-to-capture-an-idea/%20">capture an idea</a>. As <a href="/2010/01/03/a-new-way-to-browse-and-an-awkward-belated/">I wrote</a> earlier this month,</p>
+<p>I’ve read way too many crappy articles trying to convince everyone that their brains are being turned to slush by the act of <em>reblogging</em>. My view is that it’s simply the best way to <a href="http://tomorrowmuseum.com/2009/12/20/how-to-capture-an-idea/%20">capture an idea</a>. As <a href="/2010/01/03/a-new-way-to-browse-and-an-awkward-belated/">I wrote</a> earlier this month,</p>
 
 <blockquote>
   <p>A little over a year later I’m still adding to [Notes + Links] almost daily, and still frequently searching my own site for, say, something great I read about architecture a few months ago that I want to share. As Joanne McNeil of Tomorrow Museum notes in her post How to Capture an Idea: “Search is really the key reason I feel digital storage is the best place to save other people’s ideas I want to build on. However well I label paper folders, I still can’t plug in “beijing” and “shoe design” or whatever and come up with several results in a snap.” Having this searchable database of my external influences has been really interesting and it remains the real reason why I keep feverishly posting Notes + Links with near-curatorial-abandon.</p>
 </blockquote>
 
-<p><small>* Also because it&#x26;rsquo;s from a site called Notes on Notes, how freaking meta can you get? So awesome!</small></p>
+<p><small>* Also because it’s from a site called Notes on Notes, how freaking meta can you get? So awesome!</small></p>
 
 <p>(via <a href="http://the-space-in-between.tumblr.com/">the-space-in-between</a>)</p></p>

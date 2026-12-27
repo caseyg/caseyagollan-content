@@ -25,4 +25,4 @@ _micropubContentFormat: markdown
 
 Randy J. Hunt — [Pay Attention and Give a Shit — Speak Up Archive](http://www.underconsideration.com/speakup/archives/004560.html)
 
-I know I\&rsquo;ve posted this (and most of the things I posted today) before, but they all bubbled to the top of my thoughts today so here they are again.
+I know I’ve posted this (and most of the things I posted today) before, but they all bubbled to the top of my thoughts today so here they are again.

@@ -21,6 +21,6 @@ _micropubContentFormat: markdown
 
 [Amanda Palmer](http://techdirt.com/articles/20100521/1448399532.shtml)
 
-\&hellip;who scares me and makes me laugh in the same way that Marilyn Manson scares me and makes me laugh. Regardless, she does some absolutely awesome community building online and is a pioneer of interacting with her fans using the internet in a really authentic way.
+…who scares me and makes me laugh in the same way that Marilyn Manson scares me and makes me laugh. Regardless, she does some absolutely awesome community building online and is a pioneer of interacting with her fans using the internet in a really authentic way.
 
 (via [austinkleon](http://tumblr.austinkleon.com/))

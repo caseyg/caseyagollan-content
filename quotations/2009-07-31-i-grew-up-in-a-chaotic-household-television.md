@@ -14,6 +14,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> I grew up in a chaotic household. Television ordered my attention and gave it flow. Family life couldn\&rsquo;t. This is one reason I study media.
+> I grew up in a chaotic household. Television ordered my attention and gave it flow. Family life couldn’t. This is one reason I study media.
 
 — An intense, but very interesting tweet from [Jay Rosen](http://twitter.com/jayrosen_nyu/status/2946174631), Professor of Journalism @ NYU. I feel like this is true for lots of children. It is very interesting in general to think about how and why TV holds attention.

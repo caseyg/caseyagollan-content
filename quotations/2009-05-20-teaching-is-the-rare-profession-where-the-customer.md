@@ -10,6 +10,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Teaching is the rare profession where the customer isn\&rsquo;t always right and needs to be told so appropriately.
+> Teaching is the rare profession where the customer isn’t always right and needs to be told so appropriately.
 
 — [John Maeda](http://twitter.com/johnmaeda/status/1866091738)

@@ -17,4 +17,4 @@ _micropubContentFormat: markdown
 >
 > If you aren’t tailoring to each specific platform, to each specific audience, you aren’t generating content to be enjoyed or shared - you’re generating content and throwing it at as many walls as possible to see what sticks. That’s old media thinking.  That time has passed.
 
-— [attention industry: Why I\&rsquo;m against a \&lsquo;Status Standard\&rsquo;.](http://attentionindustry.com/post/241624321/why-im-against-a-status-standard)
+— [attention industry: Why I’m against a ‘Status Standard’.](http://attentionindustry.com/post/241624321/why-im-against-a-status-standard)

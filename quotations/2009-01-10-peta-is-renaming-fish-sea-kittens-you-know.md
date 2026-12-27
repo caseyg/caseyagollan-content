@@ -11,6 +11,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> PETA is renaming fish \&ldquo;sea kittens.\&rdquo; You know, because no one would want to hook and fry a sweet little kitten. The problem, as the group sees it, is fish just have bad PR.
+> PETA is renaming fish “sea kittens.” You know, because no one would want to hook and fry a sweet little kitten. The problem, as the group sees it, is fish just have bad PR.
 
-— [Now That\&rsquo;s a Whopper: PETA Rebrands Fish as \&lsquo;Sea Kittens\&rsquo; - Adages - Advertising Age](http://adage.com/adages/post?article_id=133674)
+— [Now That’s a Whopper: PETA Rebrands Fish as ‘Sea Kittens’ - Adages - Advertising Age](http://adage.com/adages/post?article_id=133674)

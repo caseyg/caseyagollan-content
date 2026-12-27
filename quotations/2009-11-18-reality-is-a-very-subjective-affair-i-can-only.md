@@ -12,6 +12,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Reality is a very subjective affair. I can only define it as a kind of gradual accumulation of information; and as specialization. You can know more and more about one thing but you can never know everything about one thing: it\&rsquo;s hopeless. So that we live more or less surrounded by ghostly objects.
+> Reality is a very subjective affair. I can only define it as a kind of gradual accumulation of information; and as specialization. You can know more and more about one thing but you can never know everything about one thing: it’s hopeless. So that we live more or less surrounded by ghostly objects.
 
 — Vladimir Nabokov (from *Maps of the Imagination*, p. 66)
