@@ -17,6 +17,7 @@ pesos-source:
   - tumblr:post:6048499910
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Digital twins]
 ---
 Intel’s “[Museum of Me](http://www.intel.com/museumofme/)” is some weird kind of advertisement mini-site that whisks you through a virtual museum of you and your Facebook friends. There is so much about this that I could get worked up about (the architecture, the conflation of art in a museum and my profile pictures in a museum) but it’s mostly just hilarious.
 

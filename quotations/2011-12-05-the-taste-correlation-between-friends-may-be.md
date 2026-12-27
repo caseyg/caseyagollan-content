@@ -13,7 +13,7 @@ pesos-source:
   - tumblr:post:13791591292
 _pesosArchive: true
 _micropubContentFormat: markdown
-ai-about: [AI]
+ai-about: [AI, Digital twins]
 ---
 > The taste correlation between friends may be greater than between two random strangers, but it’s still not very high in most cases.
 >
