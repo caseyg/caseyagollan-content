@@ -12,7 +12,7 @@ category: changelog
 draft: false
 ai-attribution:
   - AIA EAI Claude Fable 5.2 v1.0
-ai-about: [AI]
+ai-about: [AI, LLMs, Agents]
 ---
 
 ## Chat

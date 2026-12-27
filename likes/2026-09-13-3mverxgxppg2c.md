@@ -25,5 +25,5 @@ _micropubSocialSnapshots:
       parent: https://bsky.app/profile/did:plc:aeug3w4mdhnc2wv73hmrh36v/post/3mvervgdptd2e
 category:
   - bluesky
-ai-about: [AI]
+ai-about: [AI, Agents]
 ---
