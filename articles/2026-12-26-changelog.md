@@ -9,7 +9,7 @@ summary: The homepage is a sheet of paper now. Words an AI wrote are set in
   are written side by side, and a thread comes back as a thread. The AI chat
   is gone.
 category: changelog
-draft: true
+draft: false
 ai-attribution:
   - AIA EAI v1.0
 ---
@@ -70,7 +70,7 @@ ai-attribution:
 
 ## Tags and series
 
-<figure class="align-right narrow"><img src="https://files.caseyagollan.com/publishing/2026/12/8f05d3fb-a613-4562-ae92-143b2fc8797d.webp" alt="The tags page as a tree: technology with calm-technology, distributed-web, indieweb and atmosphere under it, each with a short description; organizing with governance, cooperatives and readinggroup nested inside; then 99x, meta and its children, reading and research."><figcaption>Tags as a tree.</figcaption></figure>
+<figure class="align-right narrow"><img src="https://files.caseyagollan.com/publishing/2026/12/8f05d3fb-a613-4562-ae92-143b2fc8797d.webp" alt="The tags page as a tree: technology with calm-technology, distributed-web, indieweb and atmosphere under it, each with a short description; organizing with governance, cooperatives and readinggroup nested inside; then g9x, meta and its children, reading and research."><figcaption>Tags as a tree.</figcaption></figure>
 
 * Tags are a tree with descriptions. [/tags/](https://caseyagollan.com/tags/) shows it, and a parent's page includes its children's posts. Tag pages have proper headers with the description and the tags under them. [#495](https://github.com/caseyg/caseyagollan.com/pull/495) [#499](https://github.com/caseyg/caseyagollan.com/pull/499)
 * I arrange them at /tags/edit by dragging or from the keyboard. Renaming keeps the old address working and rewrites the posts, Option-click merges tags, and hidden tags drop out of the menus. It saves after a quiet spell and never drops a change. [#495](https://github.com/caseyg/caseyagollan.com/pull/495) [#496](https://github.com/caseyg/caseyagollan.com/pull/496) [#497](https://github.com/caseyg/caseyagollan.com/pull/497)
@@ -119,7 +119,7 @@ ai-attribution:
 * Every structured post type is drawn as a fact card: events, RSVPs, checkins, reviews, recipes, reads, workouts and the rest. Untitled ones get a real name in the tab. [#490](https://github.com/caseyg/caseyagollan.com/pull/490)
 * Filtering posts to photos shows the photo grid, with its pictures sized ahead of time. [#476](https://github.com/caseyg/caseyagollan.com/pull/476) [#480](https://github.com/caseyg/caseyagollan.com/pull/480)
 * [SocialSpec](https://socialspec.org): the feeds I follow at /.well-known/following.opml, my about page as Markdown, and my h-card as a vCard. [#508](https://github.com/caseyg/caseyagollan.com/pull/508)
-* Posts can be written to my AT Protocol repository as Standard.site documents, bookmarks, events and RSVPs. It's off, apart from one article written as a test. [#492](https://github.com/caseyg/caseyagollan.com/pull/492)
+* Articles and bookmarks are written to my AT Protocol repository, articles as [Standard.site](https://standard.site) documents. Events and RSVPs will be too. [#492](https://github.com/caseyg/caseyagollan.com/pull/492) [#521](https://github.com/caseyg/caseyagollan.com/pull/521)
 
 ## Removed
 
