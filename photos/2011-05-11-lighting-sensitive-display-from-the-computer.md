@@ -16,6 +16,7 @@ pesos-source:
   - tumblr:post:5395854164
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Computer vision]
 ---
 [Lighting Sensitive Display](http://www.cs.columbia.edu/CAVE/projects/lsd/) from the Computer Vision Lab at Columbia University:
 

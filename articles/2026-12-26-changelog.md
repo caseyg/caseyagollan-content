@@ -12,6 +12,7 @@ category: changelog
 draft: false
 ai-attribution:
   - AIA EAI Claude Opus 5.5 v1.0
+ai-about: [AI]
 ---
 
 ## Homepage

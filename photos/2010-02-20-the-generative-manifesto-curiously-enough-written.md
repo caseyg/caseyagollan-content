@@ -18,6 +18,7 @@ pesos-source:
   - tumblr:post:401024021
 _pesosArchive: true
 _micropubContentFormat: html
+ai-about: [Generative]
 ---
 <p><a href="http://www.generative.net/read/home">The Generative Manifesto</a> (<em>Curiously enough written by hand</em>)</p>
 

@@ -11,6 +11,7 @@ pesos-source:
   - tumblr:post:275743978
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Generative]
 ---
 http://hascanvas.com/albersomatic/embed
 

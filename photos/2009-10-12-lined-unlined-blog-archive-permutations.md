@@ -16,6 +16,7 @@ pesos-source:
   - tumblr:post:211186353
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 [Lined & Unlined » Blog Archive » Permutations](http://linedandunlined.com/2009/10/11/permutations/)
 

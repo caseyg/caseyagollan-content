@@ -19,6 +19,7 @@ pesos-source:
   - tumblr:post:110790737
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Generative]
 ---
 [Fractal/Generative art by Lee Jang Sub](http://butdoesitfloat.com/26525)
 

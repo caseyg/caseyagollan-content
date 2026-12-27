@@ -11,5 +11,6 @@ pesos-source:
   - tumblr:post:215616071
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 This is a wonderful corner of the internet.

@@ -13,5 +13,6 @@ pesos-source:
   - tumblr:post:69269977
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Generative]
 ---
 [Intense Generative Art](http://flickr.com/photos/leonel_cunha/)

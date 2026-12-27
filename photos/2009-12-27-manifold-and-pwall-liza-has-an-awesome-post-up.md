@@ -15,6 +15,7 @@ pesos-source:
   - tumblr:post:303414548
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Generative]
 ---
 [Manifold and P_Wall](http://cmuarch2013.wordpress.com/2009/12/27/manifold-and-p_wall/)
 

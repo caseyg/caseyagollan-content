@@ -13,6 +13,7 @@ pesos-source:
   - tumblr:post:551909042
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 Big day for 20x200: Lindsay Pollock broke news this morning about our Lawrence Weiner edition to be released on Wednesday *AND* Jen is interviewed in *Fast Company*’s [Most Influential Women in Technology 2010](http://www.fastcompany.com/article/qa-with-jen-bekman-20x200). So proud!
 

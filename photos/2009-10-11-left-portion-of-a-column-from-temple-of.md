@@ -13,6 +13,7 @@ pesos-source:
   - tumblr:post:209849918
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 *Left*: *Portion of a Column (from Temple of Artemis)*, 300 B.C.
 *Right*: *13/3* by Sol Lewitt, 1981

@@ -16,6 +16,7 @@ pesos-source:
   - tumblr:post:1173239214
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Machine learning]
 ---
 Matt Jones of BERG on how [machine learning can be smarter and more endearing](http://berglondon.com/blog/2010/09/04/b-a-s-a-a-p/):
 

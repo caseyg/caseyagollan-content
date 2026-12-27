@@ -14,6 +14,7 @@ pesos-source:
   - tumblr:post:75792668
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 [hillmancurtis :: film and video :: 347 756 5049](http://www.hillmancurtis.com/index.php?/film/view/artist_series/)
 

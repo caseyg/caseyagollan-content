@@ -25,4 +25,5 @@ _micropubSocialSnapshots:
       parent: https://bsky.app/profile/did:plc:xhapvj5sk26ahcoekvbnl2gh/post/3mxulpxds3s2h
 category:
   - bluesky
+ai-about: [Natural language]
 ---

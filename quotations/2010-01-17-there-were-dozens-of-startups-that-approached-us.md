@@ -12,6 +12,7 @@ pesos-source:
   - tumblr:post:338661726
 _pesosArchive: true
 _micropubContentFormat: html
+ai-about: [Computer vision]
 ---
 <blockquote><p>There were dozens of startups that approached us at Flickr with tech that could do fantastic things with image recognition software. But we were pretty good at getting people to tag photos with what were in them. The image recognition software could tell us if a photo was a photo of Mom, but not if Mom was smiling, or looking puzzled, or dancing on her 50th anniversary. People adding tags, descriptions, titles and comments turned out to be better sources of metadata for those photos, and that metadata could then be used in interesting ways.</p></blockquote><p>— <p><a href="http://www.caterina.net/archive/001211.html?utm_source=feedburner&amp;utm_medium=feed&amp;utm_campaign=Feed%3A+Caterinanet+%28Caterina.net%29&amp;utm_content=Google+Reader">Caterina.net: How “hard” should your startup’s technology be?</a></p>
 

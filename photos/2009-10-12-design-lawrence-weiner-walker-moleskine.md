@@ -14,6 +14,7 @@ pesos-source:
   - tumblr:post:211397269
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 [Design » Lawrence Weiner / Walker Moleskine notebook](http://blogs.walkerart.org/design/2009/10/12/lawrence-weiner-walker-moleskine-notebook/)
 

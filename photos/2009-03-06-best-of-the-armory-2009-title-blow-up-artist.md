@@ -16,6 +16,7 @@ pesos-source:
   - tumblr:post:84212553
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Computer vision]
 ---
 **Best of The Armory 2009**
 

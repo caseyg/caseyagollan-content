@@ -20,6 +20,7 @@ pesos-source:
   - tumblr:post:240449116
 _pesosArchive: true
 _micropubContentFormat: html
+ai-about: [Generative]
 ---
 <p>There’s <a href="http://snarkmarket.com/2009/4056">a post so-great-it-makes-my-head-explode</a> by Robin Sloan at Snarkmarket hypothesizing that in the future (<em>though it’s a bit of a stretch</em>), magazine articles, albums, and novels could converge into events like <a href="http://www.ted.com">TED</a> or <a href="http://phootcamp.com">Phootcamp</a>.</p><blockquote>
   <p><a href="http://www.ted.com/">TED</a> is one of the sur­prise media suc­cesses of the last few years, but not by chance. Their insight was that a con­fer­ence can be a machine for mak­ing media—media that can build a big audi­ence on the web. They invested in media pro­duc­tion, and it paid off.</p>

@@ -22,4 +22,5 @@ _micropubSocialSnapshots:
     images: []
 category:
   - bluesky
+ai-about: [AI]
 ---

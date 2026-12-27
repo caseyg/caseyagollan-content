@@ -10,6 +10,7 @@ syndication:
   - https://bsky.app/profile/caseyagollan.com/post/3m23glziobd2f
 ai-attribution:
   - AIA EAI v1.0
+ai-about: [AI]
 ---
 
 ## 2025-09-29

@@ -17,6 +17,7 @@ pesos-source:
   - tumblr:post:144317336
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 This is Mona Lisa in poem form:
 

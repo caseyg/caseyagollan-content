@@ -10,6 +10,7 @@ pesos-source:
   - tumblr:post:209938407
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 > 35 . These sentences comment on art, but are not art.
 

@@ -15,6 +15,7 @@ pesos-source:
   - tumblr:post:74486321
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 My Yoko Ono Grapefruit Instructions:
 

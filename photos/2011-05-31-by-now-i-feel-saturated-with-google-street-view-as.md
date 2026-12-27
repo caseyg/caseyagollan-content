@@ -17,6 +17,7 @@ pesos-source:
   - tumblr:post:6043858852
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithms]
 ---
 By now I feel saturated with Google Street View as a utility, [a museum tour guide](http://www.googleartproject.com/) *and* [an art form](http://9-eyes.com), but it’s funny to see an archetypal Street View image taken inside of a video game. By compiling 80,000 screenshots from inside Grand Theft Auto’s Liberty City, a bunch of nerds have [fastidiously recreated](http://www.gta4.net/map/) the entire world as an interactive Street View.
 

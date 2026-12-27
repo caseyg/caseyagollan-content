@@ -14,6 +14,7 @@ pesos-source:
   - tumblr:post:129985605
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Natural language]
 ---
 It’s strange what people ask Google.
 

@@ -6,5 +6,6 @@ _micropubContentFormat: text
 category:
   - AI
 _micropubType: h-entry
+ai-about: [AI]
 ---
 AI would prefer not to.
