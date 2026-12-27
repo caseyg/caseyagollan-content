@@ -48,4 +48,6 @@ _micropubSocialSnapshots:
     thread:
       post: https://bsky.app/profile/did:plc:jjsc5rflv3cpv6hgtqhn2dcm/post/3mupyzsuyvc2r
       root: https://bsky.app/profile/did:plc:jjsc5rflv3cpv6hgtqhn2dcm/post/3mupyzsuyvc2r
+category:
+  - bluesky
 ---

@@ -21,4 +21,6 @@ _micropubSocialSnapshots:
       post: https://bsky.app/profile/did:plc:qrt5rykojeg5sbsajbu4zdke/post/3mzjoqqrpzc2p
       root: https://bsky.app/profile/did:plc:qrt5rykojeg5sbsajbu4zdke/post/3mzj5faxfn22h
       parent: https://bsky.app/profile/did:plc:tjj7wet2ww7v7rrn7lvcf37p/post/3mzjomi7lc22n
+category:
+  - bluesky
 ---

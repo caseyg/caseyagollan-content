@@ -27,4 +27,6 @@ _micropubSocialSnapshots:
     thread:
       post: https://bsky.app/profile/did:plc:cirt767ov2uwbfjfsitisanu/post/3mxrvapagms2w
       root: https://bsky.app/profile/did:plc:cirt767ov2uwbfjfsitisanu/post/3mxrvapagms2w
+category:
+  - bluesky
 ---

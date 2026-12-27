@@ -20,4 +20,6 @@ _micropubSocialSnapshots:
       post: https://bsky.app/profile/did:plc:o2zbts7lyuztn2uy5pqaikhi/post/3n4ybmtpgnc2e
       root: https://bsky.app/profile/did:plc:o2zbts7lyuztn2uy5pqaikhi/post/3n4ybmtpgnc2e
     images: []
+category:
+  - bluesky
 ---
