@@ -37,6 +37,8 @@ not a real term but a timely umbrella
 
 ## bluesky
 
+## arena
+
 # organizing
 
 ## governance
