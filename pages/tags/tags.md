@@ -5,6 +5,10 @@ renamed:
   cooperative: cooperatives
 ---
 
+# pesos
+
+"Publish Elsewhere, Syndicate (to your) Own Site" an #indieweb [concept](https://indieweb.org/PESOS) a.k.a. posts or likes from other platforms which have later been archived here
+
 # technology
 
 ## calm-technology
@@ -82,3 +86,9 @@ Photos from my (beloved) Canon PowerShot G9X
 ## researchops
 
 # wontfix
+
+# twitter
+
+# mastodon
+
+# bluesky
