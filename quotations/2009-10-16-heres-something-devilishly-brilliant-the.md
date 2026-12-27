@@ -11,10 +11,10 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Here’s something devilishly brilliant: The Huffington Post applies A/B testing to some of its headlines. Readers are randomly shown one of two headlines for the same story. After five minutes, which is enough time for such a high-traffic site, the version with the most clicks becomes the wood that everyone sees\&hellip;Think of it as a more rigorous version of magazines adjusting their covers based on newsstand sales.
+> Here’s something devilishly brilliant: The Huffington Post applies A/B testing to some of its headlines. Readers are randomly shown one of two headlines for the same story. After five minutes, which is enough time for such a high-traffic site, the version with the most clicks becomes the wood that everyone sees…Think of it as a more rigorous version of magazines adjusting their covers based on newsstand sales.
 
 —
 
 [How The Huffington Post uses real-time testing to write better headlines » Nieman Journalism Lab](http://www.niemanlab.org/2009/10/how-the-huffington-post-uses-real-time-testing-to-write-better-headlines/)
 
-Wow, that\&rsquo;s intense.
+Wow, that’s intense.

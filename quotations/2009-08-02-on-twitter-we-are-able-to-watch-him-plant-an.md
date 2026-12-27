@@ -16,6 +16,6 @@ _micropubContentFormat: markdown
 
 —
 
-[Blogging\&rsquo;s niche; Twitter\&rsquo;s niche : News-Record.com](http://www.news-record.com/blog/56184/entry/66016)
+[Blogging’s niche; Twitter’s niche : News-Record.com](http://www.news-record.com/blog/56184/entry/66016)
 
 Tumblr (*or tumblelogging if you insist*) is, for me, a happy medium between Twitter and blogging. This also explains one reason why I like Twitter: I can follow the germination of ideas in the minds of people I admire.

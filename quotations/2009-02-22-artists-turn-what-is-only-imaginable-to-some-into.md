@@ -19,6 +19,6 @@ _micropubContentFormat: markdown
 
 [Twitter / johnmaeda](http://twitter.com/johnmaeda/status/1238761407)
 
-In other words: \&ldquo;we shall lose that life which remains unarticulated\&rdquo; - Lewis Hyde
+In other words: “we shall lose that life which remains unarticulated” - Lewis Hyde
 
 And my fascination with dream-like imagery

@@ -19,6 +19,6 @@ _micropubContentFormat: markdown
 
 \- Bertrand Russell. [Dunning–Kruger effect - Wikipedia](http://en.wikipedia.org/wiki/Dunning%E2%80%93Kruger_effect)
 
-Nothing new, but it\&rsquo;s been making the internet rounds again recently. Finally reblogged out of convenience from the Tumblr dashboard! (Is that really what it\&rsquo;s come to?)
+Nothing new, but it’s been making the internet rounds again recently. Finally reblogged out of convenience from the Tumblr dashboard! (Is that really what it’s come to?)
 
 (via [giantrobotlasers](http://giantrobotlasers.com/))

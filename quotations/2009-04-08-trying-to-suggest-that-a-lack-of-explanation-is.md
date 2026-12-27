@@ -13,6 +13,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Trying to suggest that a lack of explanation is evidence that supernatural powers are at work is actually a contradiction. In effect what it\&rsquo;s saying is, \&ldquo;I can\&rsquo;t explain something, therefore I can explain it.\&rdquo;
+> Trying to suggest that a lack of explanation is evidence that supernatural powers are at work is actually a contradiction. In effect what it’s saying is, “I can’t explain something, therefore I can explain it.”
 
 — [via Kottke](http://www.kottke.org/09/04/openmindedness)

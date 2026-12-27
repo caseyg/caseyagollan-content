@@ -10,6 +10,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: html
 ---
-<blockquote><p>I don’t subscribe to the notion that simply evoking a strong visceral reaction from the viewer is a characteristic of good art work.</p></blockquote><p>— <p>Paddy Johnson — <a href="http://www.artfagcity.com/2010/03/06/in-brief-the-independent-and-volta/?utm_source=feedburner&#x26;amp;utm_medium=feed&#x26;amp;utm_campaign=Feed%3A+ArtFagCity+%28Art+Fag+City%29&#x26;amp;utm_content=Google+Reader">Art Fag City » In Brief: The Independent and Volta</a></p>
+<blockquote><p>I don’t subscribe to the notion that simply evoking a strong visceral reaction from the viewer is a characteristic of good art work.</p></blockquote><p>— <p>Paddy Johnson — <a href="http://www.artfagcity.com/2010/03/06/in-brief-the-independent-and-volta/?utm_source=feedburner&amp;utm_medium=feed&amp;utm_campaign=Feed%3A+ArtFagCity+%28Art+Fag+City%29&amp;utm_content=Google+Reader">Art Fag City » In Brief: The Independent and Volta</a></p>
 
 <p>Hallelujah to that!</p></p>

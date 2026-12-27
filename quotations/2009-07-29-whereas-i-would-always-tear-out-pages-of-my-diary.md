@@ -21,4 +21,4 @@ _micropubContentFormat: markdown
 
 [Rachel Hulin](http://www.rachelhulin.com/), photographer
 
-The [artist statement](http://www.20x200.com/art/2009/07/globe.html) that accompanies Rachel\&rsquo;s nostalgic 20x200 edition released today is what I always wished I knew how to say about my own photography.
+The [artist statement](http://www.20x200.com/art/2009/07/globe.html) that accompanies Rachel’s nostalgic 20x200 edition released today is what I always wished I knew how to say about my own photography.

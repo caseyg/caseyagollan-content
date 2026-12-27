@@ -20,4 +20,4 @@ _micropubContentFormat: markdown
 >
 > I wonder if you could plot a different course, one that created opportunities for good luck?
 
-— [Seth\&rsquo;s Blog: Willing to be lucky](http://sethgodin.typepad.com/seths_blog/2009/01/willing-to-be-l.html)
+— [Seth’s Blog: Willing to be lucky](http://sethgodin.typepad.com/seths_blog/2009/01/willing-to-be-l.html)

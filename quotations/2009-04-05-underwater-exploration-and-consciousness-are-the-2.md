@@ -14,4 +14,4 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: html
 ---
-<blockquote><p>Underwater exploration and consciousness are the 2 last unexplored places on earth.</p></blockquote><p>— Comment by &#x26;ldquo;Jason&#x26;rdquo; in <a href="http://www.facebook.com/topic.php?uid=13636284095&#x26;amp;topic=6570">a strange discussion on Matthew Barney&#x26;rsquo;s Facebook</a>.</p>
+<blockquote><p>Underwater exploration and consciousness are the 2 last unexplored places on earth.</p></blockquote><p>— Comment by “Jason” in <a href="http://www.facebook.com/topic.php?uid=13636284095&amp;topic=6570">a strange discussion on Matthew Barney’s Facebook</a>.</p>

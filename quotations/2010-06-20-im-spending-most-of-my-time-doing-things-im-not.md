@@ -12,6 +12,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> I\&rsquo;m spending most of my time doing things I\&rsquo;m not good at. It\&rsquo;s overwhelming, sometimes.
+> I’m spending most of my time doing things I’m not good at. It’s overwhelming, sometimes.
 
 — [Derek Sivers](http://sivers.org/15-years)

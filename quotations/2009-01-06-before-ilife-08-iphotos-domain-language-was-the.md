@@ -18,4 +18,4 @@ _micropubContentFormat: markdown
 >
 > Keep this in mind the next time you’re designing an app or a feature. There is a strong tendency to use the same words that you see other software using. Be cautious about copying domain language, because copying language is copying a whole approach. Think through the domain yourself. What are people trying to do? What do they care about? Find your own language to cut closer to the bone and touch your customers’ real interests. Your software will be all the better for it.
 
-— [iPhoto \&lsquo;09 and Domain Language - (37signals)](http://www.37signals.com/svn/posts/1507-iphoto-09-and-domain-language)
+— [iPhoto ‘09 and Domain Language - (37signals)](http://www.37signals.com/svn/posts/1507-iphoto-09-and-domain-language)

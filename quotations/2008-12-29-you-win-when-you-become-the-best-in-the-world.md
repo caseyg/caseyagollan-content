@@ -18,6 +18,6 @@ _micropubContentFormat: markdown
 
 —
 
-[Seth\&rsquo;s Blog: 10,000 hours](http://sethgodin.typepad.com/seths_blog/2008/12/10000-hours.html)
+[Seth’s Blog: 10,000 hours](http://sethgodin.typepad.com/seths_blog/2008/12/10000-hours.html)
 
-Not that I necessarily agree with \&ldquo;you win when you become the best in the world\&rdquo; but this is an interesting spin on Malcom Gladwell\&rsquo;s thoughts in [Outliers](http://www.amazon.com/Outliers-Story-Success-Malcolm-Gladwell/dp/0316017922)
+Not that I necessarily agree with “you win when you become the best in the world” but this is an interesting spin on Malcom Gladwell’s thoughts in [Outliers](http://www.amazon.com/Outliers-Story-Success-Malcolm-Gladwell/dp/0316017922)

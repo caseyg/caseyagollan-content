@@ -28,4 +28,4 @@ See also: [Notes on Objectified](/2009/05/20/notes-on-objectified-by-gary-hustwi
 
 > Designers from IDEO: since the invention of the microchip, objects no longer need to look like what their function is. A glass and plastic rectangle can contain the internet.
 >
-> Karim Rashid on archetypal design: \&ldquo;I have an iPod in one pocket, a cellphone in the other, and I’m on my laptop, yet I go to sit down and the chair looks like a wagon wheel with its wooden spindles!\&rdquo;
+> Karim Rashid on archetypal design: “I have an iPod in one pocket, a cellphone in the other, and I’m on my laptop, yet I go to sit down and the chair looks like a wagon wheel with its wooden spindles!”

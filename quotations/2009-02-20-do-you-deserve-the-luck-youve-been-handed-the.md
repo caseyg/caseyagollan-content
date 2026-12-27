@@ -19,6 +19,6 @@ _micropubContentFormat: markdown
 
 —
 
-[Seth\&rsquo;s Blog: Do you deserve it?](http://sethgodin.typepad.com/seths_blog/2009/02/do-you-deserve-it.html)
+[Seth’s Blog: Do you deserve it?](http://sethgodin.typepad.com/seths_blog/2009/02/do-you-deserve-it.html)
 
 Though he can be borderline cheezy, Seth Godin rarely fails to inspire.

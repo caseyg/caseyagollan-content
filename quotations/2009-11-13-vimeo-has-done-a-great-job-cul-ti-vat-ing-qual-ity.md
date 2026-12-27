@@ -21,4 +21,4 @@ _micropubContentFormat: markdown
 
 Robin Sloan — [Like a Wal-Mart shirt with hand-sewn seams « Snarkmarket](http://snarkmarket.com/2009/4144)
 
-These \&ldquo;psychological features\&rdquo; are exactly what [Jonathan Harris](http://number27.org/) is talking about in his [*World Building* vignettes](/2009/11/03/artist-jonathan-harris-has-written-a-really/), they direct the quality and type of interactions that happen within an online social space.
+These “psychological features” are exactly what [Jonathan Harris](http://number27.org/) is talking about in his [*World Building* vignettes](/2009/11/03/artist-jonathan-harris-has-written-a-really/), they direct the quality and type of interactions that happen within an online social space.

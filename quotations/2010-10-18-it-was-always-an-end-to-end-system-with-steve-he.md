@@ -21,4 +21,4 @@ _micropubContentFormat: markdown
 
 from a great interview with [John Sculley on Steve Jobs](http://www.cultofmac.com/john-sculley-on-steve-jobs-the-full-interview-transcript/63295)
 
-Systems thinking—also known as \&ldquo;integrity.\&rdquo; Making things that don\&rsquo;t just *look* good but *are* good from the prototypes to the manufacturing to the product. It\&rsquo;s a story that Apple tells but also something that is deeply evident in the products themselves.
+Systems thinking—also known as “integrity.” Making things that don’t just *look* good but *are* good from the prototypes to the manufacturing to the product. It’s a story that Apple tells but also something that is deeply evident in the products themselves.

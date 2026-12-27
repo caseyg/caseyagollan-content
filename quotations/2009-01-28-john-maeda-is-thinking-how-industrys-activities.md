@@ -14,6 +14,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> John Maeda is thinking how industry\&rsquo;s activities are punctuated with ! and . \&ndash; academia\&rsquo;s by \&ldquo; \&rdquo; and ? and ,
+> John Maeda is thinking how industry’s activities are punctuated with ! and . – academia’s by “ ” and ? and ,
 
-— [Twitter / johnmaeda: is thinking how industry\&rsquo;s \&hellip;](http://twitter.com/johnmaeda/statuses/1155428891)
+— [Twitter / johnmaeda: is thinking how industry’s …](http://twitter.com/johnmaeda/statuses/1155428891)

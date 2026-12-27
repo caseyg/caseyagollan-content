@@ -20,4 +20,4 @@ _micropubContentFormat: markdown
 >
 > Creativity demands exposure to market needs, and insulation from market fears. Give it some time to work, some support, some breathing room. That’s when creativity has a chance to change the game.
 
-— [Seth\&rsquo;s Blog: Grave new world](http://sethgodin.typepad.com/seths_blog/2009/02/grave-new-world.html)
+— [Seth’s Blog: Grave new world](http://sethgodin.typepad.com/seths_blog/2009/02/grave-new-world.html)

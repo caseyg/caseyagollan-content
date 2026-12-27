@@ -17,4 +17,4 @@ _micropubContentFormat: markdown
 
 [Malcolm Gladwell reviews Free by Chris Anderson: Books: The New Yorker](http://www.newyorker.com/arts/critics/books/2009/07/06/090706crbo_books_gladwell?currentPage=2) (via [tedr](http://tedr.tumblr.com/))
 
-I posted [brief notes on Ariely\&rsquo;s TED Talk](/2009/02/11/ted-simulcast-recap-saturday-february-6th/) earlier this year, but I definitely recommend watching [his talk, which is available in video format at TED.com](http://www.ted.com/index.php/talks/dan_ariely_on_our_buggy_moral_code.html).
+I posted [brief notes on Ariely’s TED Talk](/2009/02/11/ted-simulcast-recap-saturday-february-6th/) earlier this year, but I definitely recommend watching [his talk, which is available in video format at TED.com](http://www.ted.com/index.php/talks/dan_ariely_on_our_buggy_moral_code.html).

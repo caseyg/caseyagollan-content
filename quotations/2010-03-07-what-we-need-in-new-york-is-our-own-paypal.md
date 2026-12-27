@@ -15,4 +15,4 @@ _micropubContentFormat: markdown
 >
 > “YouTube, LinkedIn, Yelp, Slide,” she says, ticking them off on her fingers. “We need a big company to go public, throw off employees that start their own companies and create a self-propagating, thriving scene like that out here.”
 
-— [New York Isn\&rsquo;t Silicon Valley, and That\&rsquo;s Why They Like It - NYTimes.com](http://www.nytimes.com/2010/03/07/technology/07reboot.html?pagewanted=all)
+— [New York Isn’t Silicon Valley, and That’s Why They Like It - NYTimes.com](http://www.nytimes.com/2010/03/07/technology/07reboot.html?pagewanted=all)

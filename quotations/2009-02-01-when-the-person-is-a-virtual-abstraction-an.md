@@ -16,7 +16,7 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> When the person is a virtual abstraction, an impersonal representation on a computer screen, the brain treats them accordingly, and seems to invest them with less agency, emotion, etc. Perhaps - and this is a big perhaps, since nobody has done the scanning experiment - we make social decisions concerning many of our Facebook acquaintances using these \&ldquo;impersonal\&rdquo; brain areas. In other words, we might push a Facebook friend off a footbridge, but we\&rsquo;d never push a real friend.
+> When the person is a virtual abstraction, an impersonal representation on a computer screen, the brain treats them accordingly, and seems to invest them with less agency, emotion, etc. Perhaps - and this is a big perhaps, since nobody has done the scanning experiment - we make social decisions concerning many of our Facebook acquaintances using these “impersonal” brain areas. In other words, we might push a Facebook friend off a footbridge, but we’d never push a real friend.
 
 —
 

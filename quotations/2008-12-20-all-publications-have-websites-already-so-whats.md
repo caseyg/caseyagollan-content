@@ -19,6 +19,6 @@ _micropubContentFormat: markdown
 
 [The Death Throes of Print? \| Jason Santa Maria](http://jasonsantamaria.com/articles/the-death-throes-of-print/)
 
-The title is a little sensational, but the point is right on target, \&ldquo;The medium of print will not die, but its spot atop the mountain of mainstream content distribution is in its final days. This could bring about a rebirth of design innovation online.\&quot;
+The title is a little sensational, but the point is right on target, “The medium of print will not die, but its spot atop the mountain of mainstream content distribution is in its final days. This could bring about a rebirth of design innovation online."
 
-The author\&rsquo;s site is an excellent example of innovative web design, for every article published, the layout is allowed a certain amount of visual shift within the template. content is not just dropped in.
+The author’s site is an excellent example of innovative web design, for every article published, the layout is allowed a certain amount of visual shift within the template. content is not just dropped in.

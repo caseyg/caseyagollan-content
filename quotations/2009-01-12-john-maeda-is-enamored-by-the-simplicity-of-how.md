@@ -10,6 +10,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> John Maeda is enamored by the simplicity of how toddlers can make intellectual arguments: \&ldquo;Because yes.\&rdquo; Or, \&ldquo;Because no.\&rdquo;
+> John Maeda is enamored by the simplicity of how toddlers can make intellectual arguments: “Because yes.” Or, “Because no.”
 
-— [Twitter / johnmaeda: is enamored by the simplic \&hellip;](http://twitter.com/johnmaeda/statuses/1114575151)
+— [Twitter / johnmaeda: is enamored by the simplic …](http://twitter.com/johnmaeda/statuses/1114575151)

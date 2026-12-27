@@ -15,10 +15,10 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> The lore around the class is such that incoming students are often desperate to have the once-in-a-lifetime experience. As one student told me, they \&ldquo;arrive with pre-nostalgia.\&quot;
+> The lore around the class is such that incoming students are often desperate to have the once-in-a-lifetime experience. As one student told me, they “arrive with pre-nostalgia."
 
 —
 
 Sarah Thornton — Seven Days in the Art World, 45
 
-I\&rsquo;ve always just thought of it as \&ldquo;high expectations\&rdquo;, but \&ldquo;pre-nostalgia\&rdquo; is a wonderful and apt term.
+I’ve always just thought of it as “high expectations”, but “pre-nostalgia” is a wonderful and apt term.

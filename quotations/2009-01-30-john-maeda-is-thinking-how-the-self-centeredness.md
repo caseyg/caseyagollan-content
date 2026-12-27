@@ -10,6 +10,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> John Maeda is thinking how the self-centeredness inherent to the referent \&ldquo;I\&rdquo; shifts dramatically when attached to \&ldquo;am sorry.\&rdquo;
+> John Maeda is thinking how the self-centeredness inherent to the referent “I” shifts dramatically when attached to “am sorry.”
 
-— [Twitter / johnmaeda: is thinking how the self-c \&hellip;](http://twitter.com/johnmaeda/statuses/1160499941)
+— [Twitter / johnmaeda: is thinking how the self-c …](http://twitter.com/johnmaeda/statuses/1160499941)

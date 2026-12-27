@@ -14,4 +14,4 @@ _micropubContentFormat: markdown
 ---
 > Your final allegiance is not to \[the client\], but to the quality of the work, something that you cannot in good conscience permit them to jeopardize with their lack of taste.
 
-— [Michael Bierut — How to Make Your Client\&rsquo;s Logo Bigger Without Making Their Logo Bigger](http://www.core77.com/hack2work/2009/09/how_to_make_your_clients_logo.asp)
+— [Michael Bierut — How to Make Your Client’s Logo Bigger Without Making Their Logo Bigger](http://www.core77.com/hack2work/2009/09/how_to_make_your_clients_logo.asp)

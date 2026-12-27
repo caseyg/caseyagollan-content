@@ -16,7 +16,7 @@ _micropubContentFormat: markdown
 
 —
 
-[Modern Art Notes](http://www.artsjournal.com/man/) does a Q\&amp;A with incoming MOCA director Jeffrey Deitch. It’s a good read, all of it.
+[Modern Art Notes](http://www.artsjournal.com/man/) does a Q&A with incoming MOCA director Jeffrey Deitch. It’s a good read, all of it.
 
 [Part I](http://www.artsjournal.com/man/2010/01/qa_with_incoming_moca_director_2.html) \| [Part 2](http://www.artsjournal.com/man/2010/01/qa_with_incoming_moca_director_1.html) \| [Part 3](http://www.artsjournal.com/man/2010/01/qa_with_incoming_moca_director.html)
 

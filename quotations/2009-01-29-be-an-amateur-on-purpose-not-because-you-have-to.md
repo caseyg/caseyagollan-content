@@ -15,4 +15,4 @@ _micropubContentFormat: markdown
 ---
 > Be an amateur on purpose, not because you have to.
 
-— [Seth\&rsquo;s Blog: What would a professional do?](http://sethgodin.typepad.com/seths_blog/2009/01/what-would-a-professional-do.html)
+— [Seth’s Blog: What would a professional do?](http://sethgodin.typepad.com/seths_blog/2009/01/what-would-a-professional-do.html)

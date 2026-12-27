@@ -15,6 +15,6 @@ _micropubContentFormat: markdown
 
 —
 
-Michael Gartenberg, [Apple\&rsquo;s secret weapon: consumer education](http://www.macworld.com/article/151606/2010/05/gartenberg_ipad.html) from *Macworld*
+Michael Gartenberg, [Apple’s secret weapon: consumer education](http://www.macworld.com/article/151606/2010/05/gartenberg_ipad.html) from *Macworld*
 
 [My first Mac](http://www.pocketmacblog.com/blog/wp-content/uploads/2009/05/imac.jpg) included a program on it that taught you how to use a *mouse* (not that it made that godforsaken hockey puck any better—but, still!).

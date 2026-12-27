@@ -14,7 +14,7 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> A documentary shouldn\&rsquo;t answer questions. It should provoke more questions from the viewer, and not think for them.
+> A documentary shouldn’t answer questions. It should provoke more questions from the viewer, and not think for them.
 
 —
 

@@ -22,4 +22,4 @@ _micropubContentFormat: markdown
 
 [Dave Eggers](http://therumpus.net/2009/06/the-rumpus-long-interview-with-dave-eggers/)
 
-Some other interesting thoughts on print at the end of this interview\&hellip;Later this year McSweeney\&rsquo;s is releasing a newspaper, details are scant, except that it will cost $1 per copy and try very hard to make a case for the future of print.
+Some other interesting thoughts on print at the end of this interview…Later this year McSweeney’s is releasing a newspaper, details are scant, except that it will cost $1 per copy and try very hard to make a case for the future of print.

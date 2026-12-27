@@ -15,6 +15,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> \&hellip;the gift is lost in self-consciousness. (Thus O'Connor: \&ldquo;In art the self becomes self-forgetful.\&rdquo;) As soon as the musician senses that someone else is watching her, she begins to watch herself. Rather than using her gift, she is reflecting upon it. Cobwebs.
+> …the gift is lost in self-consciousness. (Thus O'Connor: “In art the self becomes self-forgetful.”) As soon as the musician senses that someone else is watching her, she begins to watch herself. Rather than using her gift, she is reflecting upon it. Cobwebs.
 
 — Lewis Hyde - The Gift

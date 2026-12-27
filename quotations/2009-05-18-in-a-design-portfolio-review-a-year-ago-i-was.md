@@ -16,4 +16,4 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> In a design portfolio review a year ago I was asked \&ldquo;Why Helvetica?\&rdquo; I should\&rsquo;ve said \&ldquo;Because austerity is a rebellion against tastelessness.\&quot;
+> In a design portfolio review a year ago I was asked “Why Helvetica?” I should’ve said “Because austerity is a rebellion against tastelessness."

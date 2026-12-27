@@ -25,8 +25,8 @@ _micropubContentFormat: markdown
 
 I know this article is talking about captions as part of the work of art, but it reminds me that I would like to see image metadata improved for image-makers, writers, and web designers. Image files have the capability to store this type of structured information but creating and displaying that data is by no means intuitive.
 
-I\&rsquo;ve seen a successful execution recently in the way that Tumblr handles audio uploads. When I [posted a song by Nico Muhly](/2010/02/24/mothertongue-pt-3-hress-by-nico-muhly-from-the/), the album art was uploaded along with the music (it\&rsquo;s lives inside the same file), was extracted by Tumblr, and displayed in my template. Zero work on my part, everyone wins.
+I’ve seen a successful execution recently in the way that Tumblr handles audio uploads. When I [posted a song by Nico Muhly](/2010/02/24/mothertongue-pt-3-hress-by-nico-muhly-from-the/), the album art was uploaded along with the music (it’s lives inside the same file), was extracted by Tumblr, and displayed in my template. Zero work on my part, everyone wins.
 
-Flickr has a good implementation of displaying camera metadata but I\&rsquo;m talking about image creators being able to easily embed titles and captions in images for others to display with ease. If image credits and captions, in this system, aren\&rsquo;t automatically displayed, they could at least be automagically inserted as editable text below the image. This would make blogging much easier and more ethical.
+Flickr has a good implementation of displaying camera metadata but I’m talking about image creators being able to easily embed titles and captions in images for others to display with ease. If image credits and captions, in this system, aren’t automatically displayed, they could at least be automagically inserted as editable text below the image. This would make blogging much easier and more ethical.
 
 (via [lapuravidagallery](http://lapuravidagallery.tumblr.com/))

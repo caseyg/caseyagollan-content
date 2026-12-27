@@ -19,4 +19,4 @@ _micropubContentFormat: markdown
 
 @[bobulate](http://twitter.com/bobulate) and @[jenbee](http://twitter.com/jenbee)
 
-I am almost literally bracing myself for the onslaught of long, \&ldquo;*slow*\&rdquo; blog posts this tweet will inevitably cause in the next few weeks, but interested to see where it goes.
+I am almost literally bracing myself for the onslaught of long, “*slow*” blog posts this tweet will inevitably cause in the next few weeks, but interested to see where it goes.

@@ -11,6 +11,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Do you make something beautiful? It could be the way you write hand written letters or leave a little extra on the product, even if maybe it\&rsquo;s not so efficient. Sometimes efficiency is beautiful, but only when it took a lot of extra effort to get there. Ordinary products are almost never beautiful. Austere products might be, but only when real effort is expended to make them that way.
+> Do you make something beautiful? It could be the way you write hand written letters or leave a little extra on the product, even if maybe it’s not so efficient. Sometimes efficiency is beautiful, but only when it took a lot of extra effort to get there. Ordinary products are almost never beautiful. Austere products might be, but only when real effort is expended to make them that way.
 
-— [Seth\&rsquo;s Blog: Beauty as a signaling strategy](http://sethgodin.typepad.com/seths_blog/2009/01/beauty-as-a-sig.html)
+— [Seth’s Blog: Beauty as a signaling strategy](http://sethgodin.typepad.com/seths_blog/2009/01/beauty-as-a-sig.html)

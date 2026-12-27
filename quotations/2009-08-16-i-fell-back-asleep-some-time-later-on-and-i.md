@@ -28,4 +28,4 @@ _micropubContentFormat: markdown
 
 Bill Callahan
 
-The lyrics to this song \&ldquo;Eid Ma Clack Shaw\&rdquo; made me laugh because almost every time that I write *brilliant* thoughts down as I\&rsquo;m falling asleep, I wake up to discover that they\&rsquo;re nonsense.
+The lyrics to this song “Eid Ma Clack Shaw” made me laugh because almost every time that I write *brilliant* thoughts down as I’m falling asleep, I wake up to discover that they’re nonsense.

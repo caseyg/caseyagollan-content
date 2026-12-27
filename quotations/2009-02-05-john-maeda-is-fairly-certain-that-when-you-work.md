@@ -13,4 +13,4 @@ _micropubContentFormat: markdown
 ---
 > John Maeda is fairly certain that when you work your hardest, the only downside is that you get tired. The upsides, however, can be limitless.
 
-— [Twitter / johnmaeda: is fairly certain that whe \&hellip;](http://twitter.com/johnmaeda/statuses/1178986301)
+— [Twitter / johnmaeda: is fairly certain that whe …](http://twitter.com/johnmaeda/statuses/1178986301)

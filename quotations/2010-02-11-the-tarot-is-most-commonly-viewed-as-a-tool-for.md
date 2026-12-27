@@ -27,4 +27,4 @@ _micropubContentFormat: markdown
 
 [Lesson 1 - Introduction to the Tarot](http://www.learntarot.com/less1.htm)
 
-I\&rsquo;m reading through Joan Bunning\&rsquo;s well written website from 1995 (throwback!) called [Learn Tarot](http://learntarot.com). Her refreshingly sane introduction makes a lot of sense to me.
+I’m reading through Joan Bunning’s well written website from 1995 (throwback!) called [Learn Tarot](http://learntarot.com). Her refreshingly sane introduction makes a lot of sense to me.

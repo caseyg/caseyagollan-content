@@ -14,4 +14,4 @@ _micropubContentFormat: markdown
 ---
 > Americans in particular conflate drugged self-abuse with depth.
 
-— [Clayton Cubitt](http://claytoncubitt.tumblr.com/post/143088498) on the validity of recently deceased artist Dash Snow\&rsquo;s work. (via [tba](http://tba.tumblr.com/post/143695563/who-is-responsible-for-getting-his-work-into-museums))
+— [Clayton Cubitt](http://claytoncubitt.tumblr.com/post/143088498) on the validity of recently deceased artist Dash Snow’s work. (via [tba](http://tba.tumblr.com/post/143695563/who-is-responsible-for-getting-his-work-into-museums))

@@ -15,4 +15,4 @@ _micropubContentFormat: markdown
 ---
 > If you want to make an apple pie from scratch, first you must invent the universe.
 
-— Carl Sagan in [Cosmos](http://www.hulu.com/cosmos). [Here\&rsquo;s the recipe for Carl\&rsquo;s apple pie](http://www.flickr.com/photos/neven/107224599/) (via [Kottke](http://kottke.org/10/01/carl-sagans-apple-pie))
+— Carl Sagan in [Cosmos](http://www.hulu.com/cosmos). [Here’s the recipe for Carl’s apple pie](http://www.flickr.com/photos/neven/107224599/) (via [Kottke](http://kottke.org/10/01/carl-sagans-apple-pie))

@@ -20,6 +20,6 @@ _micropubContentFormat: markdown
 
 —
 
-[Dept. of Science: Don’t!: Reporting \&amp; Essays: The New Yorker](http://www.newyorker.com/reporting/2009/05/18/090518fa_fact_lehrer?currentPage=all)
+[Dept. of Science: Don’t!: Reporting & Essays: The New Yorker](http://www.newyorker.com/reporting/2009/05/18/090518fa_fact_lehrer?currentPage=all)
 
-Fascinating New Yorker article by Jonah Lehrer, though I\&rsquo;m not entirely sure I agree with their definition of \&ldquo;success\&rdquo;. This hits close to home because I definitely fall on the side of immediate gratification. I could probably be happy with one really good marshmallow though, or maybe just be happy with what I have. Joachim de Posada, one of the scientists discussed in the article, has a really enjoyable TED Talk called \&ldquo;[Don\&rsquo;t Eat the Marshmallow](http://www.ted.com/talks/joachim_de_posada_says_don_t_eat_the_marshmallow_yet.html)\&rdquo; with footage of kids trying not to eat marshmallows. He\&rsquo;s also actively responding to his commenters. Cool!
+Fascinating New Yorker article by Jonah Lehrer, though I’m not entirely sure I agree with their definition of “success”. This hits close to home because I definitely fall on the side of immediate gratification. I could probably be happy with one really good marshmallow though, or maybe just be happy with what I have. Joachim de Posada, one of the scientists discussed in the article, has a really enjoyable TED Talk called “[Don’t Eat the Marshmallow](http://www.ted.com/talks/joachim_de_posada_says_don_t_eat_the_marshmallow_yet.html)” with footage of kids trying not to eat marshmallows. He’s also actively responding to his commenters. Cool!

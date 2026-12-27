@@ -12,4 +12,4 @@ _micropubContentFormat: markdown
 ---
 > The goal of design is to nail the problem, not showcase the cleverness of the designer. There are times when the solution to the problem is such a ridiculous slam dunk that cleverness only gets in the way of good work.
 
-— [Mike Monteiro — Mule Design Studio\&rsquo;s Blog](http://weblog.muledesign.com/2009/12/philadelphia_my_love.php)
+— [Mike Monteiro — Mule Design Studio’s Blog](http://weblog.muledesign.com/2009/12/philadelphia_my_love.php)

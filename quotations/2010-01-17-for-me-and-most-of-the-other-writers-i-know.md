@@ -21,6 +21,6 @@ _micropubContentFormat: markdown
 
 Anne Lamot on [shitty first drafts](http://www.43folders.com/2006/04/10/lamott-birthday)
 
-I just realized I own this book but haven\&rsquo;t read too much of it, now I\&rsquo;m psyched for it again!
+I just realized I own this book but haven’t read too much of it, now I’m psyched for it again!
 
 (via [Merlin](http://www.kungfugrippe.com/post/339495657/you-want-freewriting-ill-show-you-freewriting))

@@ -18,6 +18,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> In the seventh century BC, King Ashurbanipal took control of Mesopotamia, establishing the great Assyrian empire. As one of his first acts, he commanded his scribe Shadunu to collect every available written artifact in the kingdom\&hellip;He confiscated every single document from every temple and private home in the kingdom. Eventually, he returned with a vast collection of poems, proverbs, hymns, fables, omens, horoscopes, incantations, prayers, and more than 500 drug recipes. From this act of imperial confiscation the world\&rsquo;s first library emerged\&hellip;Just as Ptolemy would later build his library at Alexandria by confiscating books from incoming ships, Ashurbanipal built his library through coercion.
+> In the seventh century BC, King Ashurbanipal took control of Mesopotamia, establishing the great Assyrian empire. As one of his first acts, he commanded his scribe Shadunu to collect every available written artifact in the kingdom…He confiscated every single document from every temple and private home in the kingdom. Eventually, he returned with a vast collection of poems, proverbs, hymns, fables, omens, horoscopes, incantations, prayers, and more than 500 drug recipes. From this act of imperial confiscation the world’s first library emerged…Just as Ptolemy would later build his library at Alexandria by confiscating books from incoming ships, Ashurbanipal built his library through coercion.
 
 — Alex Wright, *Glut: Mastering Information Through the Ages*, p. 54

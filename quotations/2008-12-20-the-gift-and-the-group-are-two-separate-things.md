@@ -11,6 +11,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> The gift and the group are two separate things; neither stands for the other. We could say, however, that a copper is an image for the life of the group, for a true image has a life of its own\&hellip;The tribe and its gift are separate, but they are also the same.
+> The gift and the group are two separate things; neither stands for the other. We could say, however, that a copper is an image for the life of the group, for a true image has a life of its own…The tribe and its gift are separate, but they are also the same.
 
 — The Gift by Lewis Hyde

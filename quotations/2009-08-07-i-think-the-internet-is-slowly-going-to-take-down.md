@@ -22,4 +22,4 @@ Albert Brooks
 
 (via [ethanjohannes](http://ethanjohannes.tumblr.com/))
 
-This quote struck me as very interesting, but I don\&rsquo;t know whether or not I actually believe in this seeing as how I basically practice the opposite. I bet I could find some pretty good evidence of early-stage thought collaboration among the old masters. What doesn\&rsquo;t sit right with me is the idea that lowering the bar of entry for publishing and broadcasting is a bad thing.
+This quote struck me as very interesting, but I don’t know whether or not I actually believe in this seeing as how I basically practice the opposite. I bet I could find some pretty good evidence of early-stage thought collaboration among the old masters. What doesn’t sit right with me is the idea that lowering the bar of entry for publishing and broadcasting is a bad thing.

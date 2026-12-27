@@ -18,4 +18,4 @@ _micropubContentFormat: markdown
 
 [Marginal Revolution: Good sentences](http://www.marginalrevolution.com/marginalrevolution/2009/02/very-good-sentences.html)
 
-From the comments: \&ldquo;This is also the driver behind the tragedy of Michael Scott from The Office. His craving for people to like him supersedes all other concerns: job, love, money - and ironically ends up making him unlikeable.\&rdquo;
+From the comments: “This is also the driver behind the tragedy of Michael Scott from The Office. His craving for people to like him supersedes all other concerns: job, love, money - and ironically ends up making him unlikeable.”

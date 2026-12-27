@@ -12,6 +12,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Don\&rsquo;t pretend you have a policy. Just be human.
+> Don’t pretend you have a policy. Just be human.
 
-— [Seth\&rsquo;s Blog: Lessons from very tiny businesses](http://sethgodin.typepad.com/seths_blog/2009/08/lessons-from-very-tiny-businesses.html)
+— [Seth’s Blog: Lessons from very tiny businesses](http://sethgodin.typepad.com/seths_blog/2009/08/lessons-from-very-tiny-businesses.html)

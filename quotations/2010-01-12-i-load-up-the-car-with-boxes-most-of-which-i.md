@@ -21,4 +21,4 @@ _micropubContentFormat: markdown
 
 Love this short anecdote.
 
-I can\&rsquo;t find it right now, but Merlin Mann wrote something nice about short anecdotes being the idea format for writing on the internet.
+I can’t find it right now, but Merlin Mann wrote something nice about short anecdotes being the idea format for writing on the internet.

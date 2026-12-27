@@ -13,4 +13,4 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: html
 ---
-<blockquote><p>What looked like an impossible problem wasn’t a problem after all; we’d just gotten twisted up in the way we talked about it.</p></blockquote><p>— Tim Carmody, on how a <a href="http://snarkmarket.com/2010/5953?utm_source=feedburner&#x26;amp;utm_medium=feed&#x26;amp;utm_campaign=Feed%3A+snarkmarket+%28Snarkmarket%29">change of grammar can be a change of perspective</a>.</p>
+<blockquote><p>What looked like an impossible problem wasn’t a problem after all; we’d just gotten twisted up in the way we talked about it.</p></blockquote><p>— Tim Carmody, on how a <a href="http://snarkmarket.com/2010/5953?utm_source=feedburner&amp;utm_medium=feed&amp;utm_campaign=Feed%3A+snarkmarket+%28Snarkmarket%29">change of grammar can be a change of perspective</a>.</p>

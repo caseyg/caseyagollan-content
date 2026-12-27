@@ -20,4 +20,4 @@ _micropubContentFormat: markdown
 
 [Virgin America Posting - Adrants](http://www.adrants.com/2009/02/virgin-america-posting.php)
 
-*As one of the commenters noted, \&ldquo;a very please-don\&rsquo;t-sue-us apology from AdRants*
+*As one of the commenters noted, “a very please-don’t-sue-us apology from AdRants*

@@ -10,6 +10,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Whitman puts hierarchy to sleep. He attends to life wherever it moves. He would be useless in that ethic\&rsquo;s-class dilemma mentioned earlier in this book: deciding which member of the family to throw from a sinking lifeboat. All things carry equivalent worth simply by virtue of their existence, be they presidents or beetles rolling balls of dung. The contending and reckoning under which most of us suffer most of the time\&hellip;is laid aside. You may relax\&hellip;
+> Whitman puts hierarchy to sleep. He attends to life wherever it moves. He would be useless in that ethic’s-class dilemma mentioned earlier in this book: deciding which member of the family to throw from a sinking lifeboat. All things carry equivalent worth simply by virtue of their existence, be they presidents or beetles rolling balls of dung. The contending and reckoning under which most of us suffer most of the time…is laid aside. You may relax…
 
 — Lewis Hyde - The Gift

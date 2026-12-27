@@ -14,4 +14,4 @@ _micropubContentFormat: markdown
 ---
 > 1 in 2 people are of Asia, and 30% population in India are under 15 = the total US population.
 
-— [Twitter / johnmaeda: is noting world stat that \&hellip;](http://twitter.com/johnmaeda/statuses/1184229182)
+— [Twitter / johnmaeda: is noting world stat that …](http://twitter.com/johnmaeda/statuses/1184229182)

@@ -15,7 +15,7 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Why do readers like the list of n things so much? Mainly because it\&rsquo;s easier to read than a regular article. \[1\] Structurally, the list of n things is a degenerate case of essay. An essay can go anywhere the writer wants. In a list of n things the writer agrees to constrain himself to a collection of points of roughly equal importance, and he tells the reader explicitly what they are.
+> Why do readers like the list of n things so much? Mainly because it’s easier to read than a regular article. \[1\] Structurally, the list of n things is a degenerate case of essay. An essay can go anywhere the writer wants. In a list of n things the writer agrees to constrain himself to a collection of points of roughly equal importance, and he tells the reader explicitly what they are.
 
 —
 

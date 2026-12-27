@@ -22,4 +22,4 @@ _micropubContentFormat: markdown
 >
 > It seems to me, though, that the people who get things done, who lead, who grow and who make an impact… those people have goals.
 
-— [Seth\&rsquo;s Blog: The thing about goals](http://sethgodin.typepad.com/seths_blog/2009/01/the-thing-about.html)
+— [Seth’s Blog: The thing about goals](http://sethgodin.typepad.com/seths_blog/2009/01/the-thing-about.html)

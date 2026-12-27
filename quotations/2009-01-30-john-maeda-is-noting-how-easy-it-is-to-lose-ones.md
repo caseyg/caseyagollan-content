@@ -12,6 +12,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> John Maeda is noting how easy it is to lose one\&rsquo;s creative spirit to the demands of leadership if you forget to be a creative leader. I won\&rsquo;t.
+> John Maeda is noting how easy it is to lose one’s creative spirit to the demands of leadership if you forget to be a creative leader. I won’t.
 
-— [Twitter / johnmaeda: is noting how easy it is t \&hellip;](http://twitter.com/johnmaeda/statuses/1161450104)
+— [Twitter / johnmaeda: is noting how easy it is t …](http://twitter.com/johnmaeda/statuses/1161450104)

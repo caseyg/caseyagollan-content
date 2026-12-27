@@ -15,6 +15,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> Realism, like every other artistic endeavor, fails when it becomes an exercise in filling in the blanks. Realism succeeds when the author remembers to question his or her assumptions. Why do we represent dialogue the way we do? Why are smells so often absent? What is the relationship of chronology to the way we think? What are we doing when we imagine a character\&rsquo;s consciousness, the flow of thoughts through her head—and then render them on the page in some particular order, in a particular syntax? How are we manipulating the data? To what ends?
+> Realism, like every other artistic endeavor, fails when it becomes an exercise in filling in the blanks. Realism succeeds when the author remembers to question his or her assumptions. Why do we represent dialogue the way we do? Why are smells so often absent? What is the relationship of chronology to the way we think? What are we doing when we imagine a character’s consciousness, the flow of thoughts through her head—and then render them on the page in some particular order, in a particular syntax? How are we manipulating the data? To what ends?
 
 — Peter Turchi — (Maps of the Imagination, p. 90)

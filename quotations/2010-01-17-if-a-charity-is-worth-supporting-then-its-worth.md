@@ -20,4 +20,4 @@ Felix Salmon - [Don’t give money to Haiti](http://blogs.reuters.com/felix-salm
 
 Interesting and persuasive point made by Felix about doing your research about exactly how you are donating. As someone who almost immediately texted in $15 this freaked me out.
 
-I know I should\&rsquo;ve done my research but I wish the fastest, easiest, and most publicized way to micro-donate was less dubious. Anyways, I still think the texting thing is brilliant and I\&rsquo;m of the opinion that anything helps.
+I know I should’ve done my research but I wish the fastest, easiest, and most publicized way to micro-donate was less dubious. Anyways, I still think the texting thing is brilliant and I’m of the opinion that anything helps.

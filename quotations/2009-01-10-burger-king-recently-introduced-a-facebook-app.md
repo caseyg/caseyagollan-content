@@ -20,4 +20,4 @@ _micropubContentFormat: markdown
 >
 > That’s considerably less than the $15 billion valuation assigned to Facebook when Microsoft invested in the company in October 2007 and the lower valuations being tossed about in recent months.
 
-— [Facebook\&rsquo;s valuation (in Whoppers)](http://www.kottke.org/09/01/facebooks-valuation-in-whoppers)
+— [Facebook’s valuation (in Whoppers)](http://www.kottke.org/09/01/facebooks-valuation-in-whoppers)

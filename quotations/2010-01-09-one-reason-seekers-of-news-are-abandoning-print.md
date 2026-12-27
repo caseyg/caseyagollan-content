@@ -20,6 +20,6 @@ _micropubContentFormat: markdown
 
 [Cut This Story! by Michael Kinsley - The Atlantic](http://www.theatlantic.com/doc/201001/short-writing)
 
-I get the point about journalistic verbiage, but I can\&rsquo;t tell whether it\&rsquo;s my twitter-addled attention span or the ironically annoying word-counting of the author, Michael Kinsley, that\&rsquo;s to blame for me barely making it through this article bitching about the death of print journalism.
+I get the point about journalistic verbiage, but I can’t tell whether it’s my twitter-addled attention span or the ironically annoying word-counting of the author, Michael Kinsley, that’s to blame for me barely making it through this article bitching about the death of print journalism.
 
-Either way, it was [the nice illustration by George Bates](http://www.theatlantic.com/images/issues/201001/short-writing-wide.jpg) that sucked me in, something most websites don\&rsquo;t consider.
+Either way, it was [the nice illustration by George Bates](http://www.theatlantic.com/images/issues/201001/short-writing-wide.jpg) that sucked me in, something most websites don’t consider.

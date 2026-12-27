@@ -10,6 +10,6 @@ pesos-source:
 _pesosArchive: true
 _micropubContentFormat: markdown
 ---
-> The reason I love the blank canvas is because it makes everyone day-dream. The process of imagining what should be there is much more fun than if something was already there. There have been a hundred paintings imagined onto that canvas. It\&rsquo;s got unlimited potential. It\&rsquo;d be a shame to wreck that with a bunch of paint.
+> The reason I love the blank canvas is because it makes everyone day-dream. The process of imagining what should be there is much more fun than if something was already there. There have been a hundred paintings imagined onto that canvas. It’s got unlimited potential. It’d be a shame to wreck that with a bunch of paint.
 
 — Derek Sivers, on [why he hung five big blank canvases](http://sivers.org/blank) around his old apartment.

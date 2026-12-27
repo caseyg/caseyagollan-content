@@ -30,4 +30,4 @@ Erin writes:
 >
 > That’s a piece of what one sort of curatorial work aspires to achieve. And if you ask me, it’s what we should hang over our desks as well, whether we call ourselves curators or bloggers or editors or tropical penguins. Whether the frisson is emotional or intellectual, if we’re not making the hair stand up on their arms in a flash of recognition, we have work to do.
 
-Also not to be missed are the post\&rsquo;s extra paths, references, and footnotes, which have taken care of my Instapaper reading for the next week.
+Also not to be missed are the post’s extra paths, references, and footnotes, which have taken care of my Instapaper reading for the next week.

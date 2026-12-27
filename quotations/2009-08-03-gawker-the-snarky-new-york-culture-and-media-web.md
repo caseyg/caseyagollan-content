@@ -24,6 +24,6 @@ _micropubContentFormat: markdown
 
 —
 
-[Ian Shapira \&ndash; How Gawker Ripped Off My Newspaper Story - washingtonpost.com](http://www.washingtonpost.com/wp-dyn/content/article/2009/07/31/AR2009073102476.html)
+[Ian Shapira – How Gawker Ripped Off My Newspaper Story - washingtonpost.com](http://www.washingtonpost.com/wp-dyn/content/article/2009/07/31/AR2009073102476.html)
 
-I haven\&rsquo;t read this entire article but it raises interesting thoughts and questions about content producers versus distributors. Gawker often curates the news, which is not as hard as writing it yourself, yet they get most of the credit and ad dollars.
+I haven’t read this entire article but it raises interesting thoughts and questions about content producers versus distributors. Gawker often curates the news, which is not as hard as writing it yourself, yet they get most of the credit and ad dollars.
