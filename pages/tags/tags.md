@@ -5,16 +5,6 @@ renamed:
   cooperative: cooperatives
 ---
 
-# pesos
-
-"Publish Elsewhere, Syndicate (to your) Own Site" an #indieweb [concept](https://indieweb.org/PESOS) a.k.a. posts or likes from other platforms which have later been archived here
-
-## twitter
-
-## mastodon
-
-## bluesky
-
 # technology
 
 ## calm-technology
@@ -36,6 +26,16 @@ most commonly known as "bluesky" but actually a whole interesting protocol and s
 ## ai
 
 not a real term but a timely umbrella
+
+# pesos
+
+"Publish Elsewhere, Syndicate (to your) Own Site" an #indieweb [concept](https://indieweb.org/PESOS) a.k.a. posts or likes from other platforms which have later been archived here
+
+## twitter
+
+## mastodon
+
+## bluesky
 
 # organizing
 
