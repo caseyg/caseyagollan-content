@@ -21,7 +21,7 @@ pesos-source:
   - tumblr:post:350513950
 _pesosArchive: true
 _micropubContentFormat: markdown
-ai-about: [Processing]
+ai-uses: [Processing]
 ---
 One of the projects I’m currently working on is translating [a piece of music](http://drop.io/tombofregrets) into a color relationship, but I’m having trouble unpacking the dense composition.
 

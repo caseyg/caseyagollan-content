@@ -26,5 +26,6 @@ _micropubSocialSnapshots:
       root: https://bsky.app/profile/did:plc:k4cu3cld44akx3irhvxxsvse/post/3mvrzaumpnnj2
 category:
   - bluesky
-ai-about: [Algorithmic art, Bots]
+ai-uses: [Bots]
+ai-about: [Algorithmic art]
 ---

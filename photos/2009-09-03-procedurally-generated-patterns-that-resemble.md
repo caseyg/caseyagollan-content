@@ -16,7 +16,8 @@ pesos-source:
   - tumblr:post:178791868
 _pesosArchive: true
 _micropubContentFormat: html
-ai-about: [Generative, Processing]
+ai-uses: [Processing]
+ai-about: [Generative]
 ---
 <blockquote>Procedurally generated patterns that resemble cities, from <a href="http://www.complexification.net/gallery/machines/substrate/">Substrate</a>. The source code is written in <a href="http://processing.org/">Processing</a> and is <a href="http://www.complexification.net/gallery/machines/substrate/appletm/substrate_m.pde/">available</a>.  You can <a href="http://www.complexification.net/gallery/machines/substrate/appletm/index.html">see the patterns form</a> in an applet. Pretty cool. (via <a href="http://bldgblog.blogspot.com/2009/08/procedural-destruction-and-algorithmic.html">BLDG BLOG</a>)</blockquote>
 
