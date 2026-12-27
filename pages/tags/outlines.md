@@ -24,4 +24,3 @@
 
 - [Thinking out loud about Daylight Computer, e-ink, and paper](/2026/12/26/thinking-out-loud-about-daylight-computer-e-ink-and-paper/)
 - [Poem town](draft:3ACD89A7-4FDA-405B-A561-0D73FAFD73BD)
-- [#weeknotes](/tags/weeknotes/)
