@@ -22,5 +22,7 @@ _micropubSocialSnapshots:
     thread:
       post: https://bsky.app/profile/did:plc:dza4xvuc5eq24wmt6cj3r57l/post/3mztw6z2l4k2c
       root: https://bsky.app/profile/did:plc:dza4xvuc5eq24wmt6cj3r57l/post/3mztw6z2l4k2c
+category:
+  - bluesky
 ---
 Dooo iiitttt 🫶

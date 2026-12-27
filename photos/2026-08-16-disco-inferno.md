@@ -11,6 +11,9 @@ syndication:
 pesos-source:
   - mastodon:post:117106657591489237
   - at://did:plc:s3fw2giksymfvruno3tvem4k/app.bsky.feed.post/3mt7ttvabhk27
+category:
+  - mastodon
+  - bluesky
 ---
 
 A pixelated photo of a page of a book with all text blurred out except two segments reading “Virtue Hoarders” and “In the eternal words of my late Latin teacher at the City of University of New York, “Disco Inferno“ or “I learn in Hell.“ 

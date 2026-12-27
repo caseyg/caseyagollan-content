@@ -5,4 +5,6 @@ pesos-source:
 like-of:
   - https://bsky.app/profile/did:plc:vg6rczizmgropmoqacijzbv6/post/3mzjenyizms2q
 deleted: true
+category:
+  - bluesky
 ---
