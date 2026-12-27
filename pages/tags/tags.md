@@ -9,6 +9,8 @@ renamed:
 
 ## calm-technology
 
+### e-ink
+
 ## distributed-web
 
 broader term for exciting things happening with decentralization of technology...towards data ownership, some agency, more autonomy, etc.
