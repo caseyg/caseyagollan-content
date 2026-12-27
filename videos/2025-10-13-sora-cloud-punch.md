@@ -7,6 +7,7 @@ syndication:
   - https://social.coop/@caseyg/115364807512774922
   - https://bsky.app/profile/caseyagollan.com/post/3m32cknowgp2r
 updated: 2025-10-12T23:47:43.778-04:00
+ai-uses: [AI]
 ai-about: [AI]
 ---
 

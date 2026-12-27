@@ -9,7 +9,7 @@ pesos-source:
   - tumblr:post:26864677517
 _pesosArchive: true
 _micropubContentFormat: markdown
-ai-about: [Markov]
+ai-uses: [Markov]
 ---
 charge tuition to brooklyn
 

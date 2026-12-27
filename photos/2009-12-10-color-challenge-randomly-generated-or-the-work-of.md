@@ -15,6 +15,7 @@ pesos-source:
   - tumblr:post:277346517
 _pesosArchive: true
 _micropubContentFormat: markdown
-ai-about: [Generative, Processing]
+ai-uses: [Processing]
+ai-about: [Generative]
 ---
 Color challenge: randomly generated or the work of Joseph Albers?
