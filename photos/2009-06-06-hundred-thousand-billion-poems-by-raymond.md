@@ -14,7 +14,7 @@ pesos-source:
   - tumblr:post:119154104
 _pesosArchive: true
 _micropubContentFormat: html
-ai-about: [Algorithmic art]
+ai-about: [Algorithmic art, Oulipo]
 ---
 <p><a href="http://www.flickr.com/photos/thomasguest/3597995774/"><em>Hundred Thousand Billion Poems</em></a>, by Raymond Queneau, <a href="http://en.wikipedia.org/wiki/Hundred_Thousand_Billion_Poems">reminds</a> me of Borges’s Library of Babel:</p>
 
