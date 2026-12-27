@@ -2,6 +2,7 @@
 date: 2009-07-18T16:47:03-04:00
 title: MonaTweeta
 bookmarkOf: http://www.flickr.com/photos/quasimondo/3518306770/
+ai-attribution: [AIA Ph Google Translate v1.0]
 category:
   - art
   - technology
