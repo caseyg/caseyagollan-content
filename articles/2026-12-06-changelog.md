@@ -10,7 +10,7 @@ summary: The homepage is a front page now, with recent writing and notes above
 category: changelog
 draft: false
 ai-attribution:
-  - AIA EAI v1.0
+  - AIA EAI Claude Fable 5.2 v1.0
 ---
 
 ## Homepage

@@ -11,7 +11,7 @@ summary: The homepage is a sheet of paper now. Words an AI wrote are set in
 category: changelog
 draft: false
 ai-attribution:
-  - AIA EAI v1.0
+  - AIA EAI Claude Opus 5.5 v1.0
 ---
 
 ## Homepage
