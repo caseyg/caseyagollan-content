@@ -1,6 +1,7 @@
 ---
 date: 2012-07-09T19:52:06-04:00
 title: Another notch in the belt of artificial intelligence!
+ai-attribution: [AIA EAI Text analysis v1.0]
 category:
   - tumblr
 syndication:
