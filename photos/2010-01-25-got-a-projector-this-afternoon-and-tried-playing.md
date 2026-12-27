@@ -17,6 +17,7 @@ pesos-source:
   - tumblr:post:352213576
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Processing]
 ---
 Got a projector this afternoon and tried playing with [the Processing app I put together](/2010/01/24/one-of-the-projects-im-currently-working-on-is/) to take notes about music on an animated timeline.
 

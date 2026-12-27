@@ -15,6 +15,7 @@ pesos-source:
   - tumblr:post:289967970
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Processing]
 ---
 I’ve been meaning to post this since for-e-ver ago when I first came across it. It’s a visualization of a [*Choose Your Own Adventure*](http://en.wikipedia.org/wiki/Choose_Your_Own_Adventure)\* book and all the possible choices you can make. Every single aspect of these visualizations (there are waaay more on the site, including animations, webs, and interactive books) is absolutely top notch in terms of style, interaction design, and thoroughness of execution.
 
