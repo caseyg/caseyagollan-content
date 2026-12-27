@@ -15,6 +15,7 @@ pesos-source:
   - tumblr:post:348234919
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 [*American Pixels* by Jörg M Colberg](http://www.jmcolberg.com/pixels/pixels.htm))
 

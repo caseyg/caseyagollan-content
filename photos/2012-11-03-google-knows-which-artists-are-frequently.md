@@ -11,5 +11,6 @@ pesos-source:
   - tumblr:post:34902060312
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithms]
 ---
 Google knows which artists are “frequently mentioned on THE WEB.” And they are…Lou Reed…and Carvaggio. Algorithms are weird. People are weird.

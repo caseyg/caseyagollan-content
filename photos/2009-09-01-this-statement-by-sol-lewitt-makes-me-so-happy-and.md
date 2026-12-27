@@ -14,6 +14,7 @@ pesos-source:
   - tumblr:post:176865787
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 This statement by [Sol LeWitt](http://en.wikipedia.org/wiki/Sol_LeWitt) makes me so happy and excited that I could scream!
 

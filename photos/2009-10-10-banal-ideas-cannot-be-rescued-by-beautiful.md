@@ -15,6 +15,7 @@ pesos-source:
   - tumblr:post:209019417
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 > Banal ideas cannot be rescued by beautiful execution. — Sol Lewitt
 

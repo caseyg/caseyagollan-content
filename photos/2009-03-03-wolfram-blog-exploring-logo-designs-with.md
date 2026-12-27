@@ -17,6 +17,7 @@ pesos-source:
   - tumblr:post:83058310
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Generative]
 ---
 [Wolfram Blog : Exploring Logo Designs with Mathematica](http://blog.wolfram.com/2009/02/26/exploring-logo-designs-with-mathematica/)
 

@@ -11,6 +11,7 @@ draft: false
 ai-attribution:
   - AIA EAI Claude Fable 5.2 v1.0
 updated: 2026-12-07T00:19:04-05:00
+ai-about: [AI]
 ---
 
 ## Live cursors

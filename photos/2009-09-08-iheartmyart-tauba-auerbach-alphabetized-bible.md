@@ -16,6 +16,7 @@ pesos-source:
   - tumblr:post:183376455
 _pesosArchive: true
 _micropubContentFormat: html
+ai-about: [Algorithmic art]
 ---
 <p><a href="http://www.iheartmyart.com/post/183344327/tauba-auerbach-alphabetized-bible-2006">iheartmyart</a>:</p>
 

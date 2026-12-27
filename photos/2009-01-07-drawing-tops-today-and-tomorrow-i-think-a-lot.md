@@ -13,6 +13,7 @@ pesos-source:
   - tumblr:post:69056301
 _pesosArchive: true
 _micropubContentFormat: html
+ai-about: [Algorithmic art]
 ---
 <p><a href="http://www.todayandtomorrow.net/2009/01/08/drawing-tops/"> Drawing Tops – today and tomorrow</a></p>
 <p>I think a lot about outsourcing art production (this artist need not create the work - Lawrence Weiner) or creating art machines. This is an art machine!</p>

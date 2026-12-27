@@ -10,6 +10,7 @@ pesos-source:
   - tumblr:post:80009470
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithms]
 ---
 > After writing The Cat in the Hat in 1955 using only 223 words, Dr. Seuss bet his publisher that he could write a book using only 50 words. Seuss collected on the wager in 1960 with the publication of Green Eggs and Ham. Here are the 50 distinct words used in the book:
 >

@@ -16,6 +16,7 @@ pesos-source:
   - tumblr:post:441583506
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 https://www.youtube.com/watch?v=n2O8bMlEijg
 

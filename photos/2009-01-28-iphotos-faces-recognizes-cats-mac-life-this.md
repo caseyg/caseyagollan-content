@@ -16,6 +16,7 @@ pesos-source:
   - tumblr:post:73770205
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Computer vision]
 ---
 [iPhoto’s Faces Recognizes Cats \| Mac\|Life](http://www.maclife.com/article/news/iphotos_faces_recognizes_cats)
 

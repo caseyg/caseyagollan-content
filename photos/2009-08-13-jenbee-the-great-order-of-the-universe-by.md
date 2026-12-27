@@ -12,6 +12,7 @@ pesos-source:
   - tumblr:post:162030324
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 [jenbee](http://jenbee.tumblr.com/post/161857502/the-great-order-of-the-universe-by-christian-b-k):
 

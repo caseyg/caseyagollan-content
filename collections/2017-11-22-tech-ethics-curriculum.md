@@ -482,6 +482,7 @@ category:
 pesos-source:
   - arena:channel:110721
 _micropubType: h-entry
+ai-about: [AI]
 ---
 Roughly imported from: https://docs.google.com/spreadsheets/d/1jWIrA8jHz5fYAW4h9CkUD8gKS5V98PDJDymRf8d9vKI/edit?ts=5a160ba1#gid=0
 

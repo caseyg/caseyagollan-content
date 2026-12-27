@@ -11,6 +11,7 @@ pesos-source:
   - tumblr:post:71407463
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 > THROWING PIECE
 >

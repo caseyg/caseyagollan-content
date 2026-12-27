@@ -14,6 +14,7 @@ pesos-source:
   - tumblr:post:82391251
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 [Conditional Design](http://www.conditionaldesign.org/)
 

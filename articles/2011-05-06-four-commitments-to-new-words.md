@@ -16,6 +16,7 @@ pesos-source:
   - tumblr:post:5238144562
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [AI]
 ---
 On [a panel](http://www.festivalofideasnyc.com/program#event-1794) today Vito Acconci (now an architect) mentioned that he works with a studio because it takes *a group* of people to design public spaces. A space designed by one person is always private. A space designed by two can never escape the couple. At three a group is formed, and they can start to address the idea of a public. But who exactly is this public? As social networking sites like Facebook desensitize the masses to the words “friend” and even “family,” he said, it’s imperative that we find new words to articulate exactly who it is we design our cities for.
 

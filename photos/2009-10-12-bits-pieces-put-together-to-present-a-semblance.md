@@ -12,6 +12,7 @@ pesos-source:
   - tumblr:post:211396580
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 BITS & PIECES PUT TOGETHER TO PRESENT A SEMBLANCE OF A WHOLE
 LAWRENCE WEINER

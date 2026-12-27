@@ -7,6 +7,7 @@ syndication:
   - https://social.coop/@caseyg/115364807512774922
   - https://bsky.app/profile/caseyagollan.com/post/3m32cknowgp2r
 updated: 2025-10-12T23:47:43.778-04:00
+ai-about: [AI]
 ---
 
 Tired: Coffee and Claude pop-up. Wired: Kool-Aid and OpenAI data center water brand collab. https://sora.chatgpt.com/p/s_68ec6555881881919ff265602115383d

@@ -12,6 +12,7 @@ pesos-source:
   - tumblr:post:5266023631
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [AI]
 ---
 [*Taking out the Taliban; Home for Dinner*](http://www.pbs.org/wgbh/pages/frontline/digitalnation/waging-war/remote-control-war/taking-out-the-taliban-home-for-dinner.html) on PBS Frontline:
 

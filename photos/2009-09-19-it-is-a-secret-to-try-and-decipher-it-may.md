@@ -13,6 +13,7 @@ pesos-source:
   - tumblr:post:191565663
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithmic art]
 ---
 > IT IS A SECRET.
 > TO TRY AND DECIPHER IT

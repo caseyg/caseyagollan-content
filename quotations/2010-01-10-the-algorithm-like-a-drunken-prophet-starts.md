@@ -15,6 +15,7 @@ pesos-source:
   - tumblr:post:326354088
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Algorithms]
 ---
 > The algorithm, like a drunken prophet, starts spitting out phrase after phrase: “butterfly cake,” “shin splints,” “Harley-Davidson belt buckles.”
 >
