@@ -61,6 +61,8 @@ not a real term but a timely umbrella
 
 # g9x
 
+Photos from my (beloved) Canon PowerShot G9X
+
 # meta
 
 ## introduction
