@@ -9,7 +9,7 @@ summary: The homepage is a sheet of paper now. Words an AI wrote are set in
   are written side by side, and a thread comes back as a thread. The AI chat
   is gone.
 category: changelog
-draft: false
+draft: true
 ai-attribution:
   - AIA EAI v1.0
 ---
