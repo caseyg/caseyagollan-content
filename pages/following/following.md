@@ -122,3 +122,23 @@ title: Following
 - [Yaak](https://yaak.app/) <https://yaak.app/rss.xml>
 - [Zach Leatherman](https://www.zachleat.com/) <https://www.zachleat.com/web/feed/>
 - [Zettlr](https://zettlr.com/) <https://zettlr.com/feed>
+- [Aaron Swartz](http://www.aaronsw.com/weblog/) <http://www.aaronsw.com/weblog/index.xml>
+- [evhead (Evan Williams)](https://medium.com/@ev) <https://medium.com/feed/@ev>
+- [GitHub Blog](https://github.blog/) <https://github.blog/feed/>
+- [MetaFilter](https://www.metafilter.com/) <https://rss.metafilter.com/metafilter.rss>
+- [Seth's Blog (Seth Godin)](https://seths.blog/) <https://seths.blog/feed/>
+
+## Newsletters
+
+- [Accessibility Weekly](https://a11yweekly.com/) <https://a11yweekly.com/feed/>
+- [Artforum](https://www.artforum.com/) <https://www.artforum.com/feed/>
+- [Culture Study (Anne Helen Petersen)](https://annehelen.substack.com/) <https://annehelen.substack.com/feed>
+- [Jack Cheng](https://jackcheng.com/) <https://jackcheng.com/feed.xml>
+- [Oversharing](https://oversharing.substack.com/) <https://oversharing.substack.com/feed>
+- [Submitted For Your Perusal (Matt Thomas)](https://submittedforyourperusal.com/) <https://submittedforyourperusal.com/feed/>
+- [The Mnemonic Deep (Matthew Battles)](https://matthewbattles.substack.com/) <https://matthewbattles.substack.com/feed>
+
+## Hidden
+
+- https://anthonymobile.com/
+- https://youngna.tumblr.com/
