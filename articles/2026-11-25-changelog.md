@@ -11,7 +11,7 @@ summary: An AI chat that follows me around the site, with tools for searching,
 category: changelog
 draft: false
 ai-attribution:
-  - AIA EAI v1.0
+  - AIA EAI Claude Fable 5.2 v1.0
 ---
 
 ## Chat

@@ -9,7 +9,7 @@ summary: Live cursors and cursor chat on every page. The site is now an MCP
 category: changelog
 draft: false
 ai-attribution:
-  - AIA EAI v1.0
+  - AIA EAI Claude Fable 5.2 v1.0
 updated: 2026-12-07T00:19:04-05:00
 ---
 

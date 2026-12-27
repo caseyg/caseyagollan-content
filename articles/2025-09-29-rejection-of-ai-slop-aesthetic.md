@@ -10,7 +10,7 @@ syndication:
   - https://bsky.app/profile/caseyagollan.com/post/3lzyechv4sp2e
 updated: 2026-12-07T01:41:41-05:00
 ai-attribution:
-  - AIA Ph v1.0
+  - AIA Ph Claude v1.0
 ---
 
 Wikipedia has an excellent and fascinating page on [Signs of AI Writing](https://en.m.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), which [qualify a page for "speedy deletion"](https://www.404media.co/wikipedia-editors-adopt-speedy-deletion-policy-for-ai-slop-articles/) instead of requiring the community to waste their time deliberating the merits of obvious AI slop.

@@ -9,7 +9,7 @@ summary: A post composer at /new and a rebuilt edit page, so I can write, edit
 category: changelog
 draft: false
 ai-attribution:
-  - AIA EAI v1.0
+  - AIA EAI Claude Opus 5.5 v1.0
 ---
 
 ## Publishing

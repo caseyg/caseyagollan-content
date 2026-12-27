@@ -10,7 +10,7 @@ summary: A day on tables. Talking to a table writes notes, and a ramble comes
 category: changelog
 draft: false
 ai-attribution:
-  - AIA EAI v1.0
+  - AIA EAI Claude Fable 5.2 v1.0
 updated: 2026-12-07T00:15:26-05:00
 ---
 
