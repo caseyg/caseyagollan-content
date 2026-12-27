@@ -29,5 +29,5 @@ _micropubSocialSnapshots:
       root: https://bsky.app/profile/did:plc:cirt767ov2uwbfjfsitisanu/post/3mxrvapagms2w
 category:
   - bluesky
-ai-about: [AI]
+ai-about: [AI, LLMs, Agents]
 ---
