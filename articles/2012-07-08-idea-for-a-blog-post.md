@@ -1,6 +1,7 @@
 ---
 date: 2012-07-08T01:31:34-04:00
 title: "Idea for a blog post:"
+ai-attribution: [AIA EAI Markov v1.0]
 category:
   - tumblr
 syndication:
