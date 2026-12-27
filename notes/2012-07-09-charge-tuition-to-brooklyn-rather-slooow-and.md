@@ -1,6 +1,6 @@
 ---
 date: 2012-07-09T19:37:07-04:00
-ai-attribution: [AIA EAI Markov v1.0]
+ai-attribution: [AIA EAI v1.0]
 category:
   - tumblr
 syndication:
@@ -9,6 +9,7 @@ pesos-source:
   - tumblr:post:26864677517
 _pesosArchive: true
 _micropubContentFormat: markdown
+ai-about: [Markov]
 ---
 charge tuition to brooklyn
 

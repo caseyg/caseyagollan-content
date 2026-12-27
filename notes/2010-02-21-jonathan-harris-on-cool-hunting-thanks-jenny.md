@@ -14,7 +14,7 @@ pesos-source:
   - tumblr:post:403220591
 _pesosArchive: true
 _micropubContentFormat: markdown
-ai-about: [Generative]
+ai-about: [Generative, Processing]
 ---
 https://www.youtube.com/watch?v=SL81Kgn1jfc
 

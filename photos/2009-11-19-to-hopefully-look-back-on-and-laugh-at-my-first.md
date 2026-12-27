@@ -14,6 +14,6 @@ pesos-source:
   - tumblr:post:250360691
 _pesosArchive: true
 _micropubContentFormat: markdown
-ai-about: [Generative]
+ai-about: [Generative, Processing]
 ---
 To hopefully look back on and laugh at: “*My First Processing Sketch!*”
