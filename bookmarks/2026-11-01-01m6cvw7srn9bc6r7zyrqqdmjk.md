@@ -6,6 +6,6 @@ _micropubContentFormat: text
 category:
   - AI
 _micropubType: h-entry
-ai-about: [AI, LLMs]
+ai-about: [AI, Large language models]
 ---
 AI would prefer not to.

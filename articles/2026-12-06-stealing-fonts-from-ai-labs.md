@@ -217,7 +217,7 @@ syndication:
   - https://social.coop/@caseyg/117743480720925705
   - https://social.coop/@caseyg/117743480830986603
   - https://social.coop/@caseyg/117743480850112568
-ai-about: [AI, LLMs, AI labs]
+ai-about: [AI, Large language models, AI labs]
 ---
 Because I work in tech but didn't study computer science or business, about exactly half the people I know see the letters "AI" and recoil in horror. Most thinkers I admire have by this point published AI statements explaining why they *don't touch the stuff*. I think this is cool and righteous. I share a lot of the disgust! But for various reasons ("cognitive surrender"? "ethical fade"? addictive personality? just following orders?) I do work with AI a lot. Which keeps me attending to its qualities and consequences.
 
