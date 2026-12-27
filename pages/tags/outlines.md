@@ -14,3 +14,7 @@
 # indieweb
 
 - [Ftrain 2026](draft:284942D9-FCB0-4A01-A073-E5EBC082EA2B)
+
+# atmosphere
+
+- [Anisota](draft:DA4292C3-011B-445A-AFC4-5892544860A1)
