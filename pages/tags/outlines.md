@@ -21,12 +21,14 @@
 - [Posting: Bluesky, Blacksky, Northsky](draft:A7AB0BDF-EF18-4C4B-8A5A-1F8FF6D825D1)
 - [Protocol: AT Protocol, PDS MOOver, Lexicon Community, PDSls, and Aturi](draft:9C2E14E1-DBEB-4524-9B5C-869C966C0FD2)
 - [Anisota (Alternate UI)](draft:DA4292C3-011B-445A-AFC4-5892544860A1)
-- [Semble (Bookmarks)](draft:CB878BDC-A5F3-4408-858C-78B2D5157324)
+- [Semble and Skyreader (Research and Bookmarks)](draft:CB878BDC-A5F3-4408-858C-78B2D5157324)
+- [(Music)](draft:A54D459F-2559-43C9-97DA-E627FAD51AFC)
 - [Lichen (Wikis), ATDrive (Docs, Sheets)](draft:368412A2-56B3-4669-8D87-FD9FD0CB55EC)
 - [Tangled (Code)](draft:6B10B1BF-41A6-41B8-8544-FD805C7BBCA0)
 - [Grain (Photos)](draft:7EF96CBA-6261-44DA-947F-0F3DBD7CDEE0)
 - [Leaflet, PCKT, Offprint (Writing, Reading), Sill (Aggregation)](draft:83FB7EA8-DE2C-419D-9D2D-740A71B30C0D)
 - [Germ (DMs)](draft:01B8E8D4-5133-4C2C-A0A6-9769A02F03AC)
+- [Spam](draft:44459CAC-3B33-4301-8E2A-535C634195F3)
 
 # e-ink
 
