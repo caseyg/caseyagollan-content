@@ -26,8 +26,9 @@
 - [Lichen (Wikis), ATDrive (Docs, Sheets)](draft:368412A2-56B3-4669-8D87-FD9FD0CB55EC)
 - [Tangled (Code)](draft:6B10B1BF-41A6-41B8-8544-FD805C7BBCA0)
 - [Grain (Photos)](draft:7EF96CBA-6261-44DA-947F-0F3DBD7CDEE0)
-- [Leaflet, PCKT, Offprint (Writing, Reading), Sill (Aggregation)](draft:83FB7EA8-DE2C-419D-9D2D-740A71B30C0D)
+- [Leaflet, PCKT, Offprint (Writing, Reading, Books), Sill (Link Aggregation)](draft:83FB7EA8-DE2C-419D-9D2D-740A71B30C0D)
 - [Germ (DMs)](draft:01B8E8D4-5133-4C2C-A0A6-9769A02F03AC)
+- [(Video, String among)](draft:3E3A46B7-42B0-4400-9684-1EA9BE8682E0)
 - [Spam](draft:44459CAC-3B33-4301-8E2A-535C634195F3)
 
 # e-ink
