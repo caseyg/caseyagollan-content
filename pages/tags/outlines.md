@@ -17,7 +17,7 @@
 
 # atmosphere
 
-- [An omnivores tour of the atmosphere](draft:9E939029-15C9-495C-AAE1-BD826C7BBB20)
+- [An omnivores tour of the atmosphere (AT Store, Data)](draft:9E939029-15C9-495C-AAE1-BD826C7BBB20)
 - [Posting: Bluesky, Blacksky, Northsky](draft:A7AB0BDF-EF18-4C4B-8A5A-1F8FF6D825D1)
 - [Protocol: AT Protocol, PDS MOOver, Lexicon Community, PDSls, and Aturi](draft:9C2E14E1-DBEB-4524-9B5C-869C966C0FD2)
 - [Anisota (Alternate UI)](draft:DA4292C3-011B-445A-AFC4-5892544860A1)
